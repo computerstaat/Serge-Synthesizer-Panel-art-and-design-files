@@ -35,8 +35,8 @@ upload files. Plus panel artwork from 1973 paperface to STS and CGS, with drill 
 
 | Category | Folder name | Size | Panels |
 |---|---|---|---|
-| Single modules | `Module` | 4U, 175 mm high, 1"–8" wide (Loudest Warning format) | 95 |
-| M-Class | `M-Class` | 8" × 7" | 28 |
+| Single modules | `Module` | 4U, 175 mm high, 1"–9" wide less 1/16" (1/32" off each side so neighbours don't crowd; Loudest Warning format) | 95 |
+| M-Class | `M-Class` | 7 7/8" × 7" (1/16" off each side of 8") | 28 |
 | Full panels | `Full Panel` | 17" × 7" | 26 |
 | Quarter panels | `Quarter Panel` | 4.25" × 7" | 8 |
 

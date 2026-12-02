@@ -87,7 +87,7 @@ def body(root, thumb, links):
             '</div><div class="f chips2" id="eras"><button class="chip on" data-v="">All</button>%s</div>'
             '<label class="pcb"><input id="pcb" type="checkbox"> PCB available</label><div class="lst" id="lst"></div></div>'
             '<div><div class="opts"><label>Panel width <select id="pw"><option value="fit">Fit to modules</option>'
-            '<option value="17" selected>17" full panel</option><option value="8">8" M-Class</option><option value="4.25">4.25" quarter panel</option>'
+            '<option value="17" selected>17" full panel</option><option value="7.875">7 7/8" M-Class</option><option value="4.25">4.25" quarter panel</option>'
             '<option value="custom">Custom...</option></select></label><input id="cw" type="number" step="0.25" min="1" value="12" style="display:none;width:80px" aria-label="Custom width in inches">'
             
             '<label>Background <select id="bg"><option value="#ffffff">White</option><option value="#000000">Black</option><option value="none">None</option></select></label>'
