@@ -85,8 +85,13 @@ async function draw(){const two=nr()>1;$('rowpick').style.display=two?'':'none';
 const ser=o=>'<?xml version="1.0" encoding="UTF-8"?>\n'+new XMLSerializer().serializeToString(o);
 function save(blob,name){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000)}
 function nm(){return($('nm').value.trim()||'Serge_panel').replace(/[^\w.-]+/g,'_')}
+/* canvas PNGs carry no resolution, and Front Panel Designer then assumes its own (about 300 dpi), so a 400 dpi print came in 1.33x too big.
+   Write a pHYs chunk with the real dpi (pixels per metre) right after IHDR so the print imports at true size. */
+async function pngDpi(b,dpi){const a=new Uint8Array(await b.arrayBuffer()),p=Math.round(dpi/0.0254),ch=new Uint8Array(21),v=new DataView(ch.buffer);
+ v.setUint32(0,9);ch.set([112,72,89,115],4);v.setUint32(8,p);v.setUint32(12,p);ch[16]=1;v.setUint32(17,crc(ch.subarray(4,17)));
+ return new Blob([a.subarray(0,33),ch,a.subarray(33)],{type:'image/png'})}
 function png(o,dpi,cb){const w0=parseFloat(o.getAttribute('width')),h0=parseFloat(o.getAttribute('height'));let w=Math.round(w0*dpi),h=Math.round(h0*dpi);const sc=Math.min(1,16000/Math.max(w,h));w=Math.round(w*sc);h=Math.round(h*sc);
- const img=new Image();img.onload=()=>{const c=document.createElement('canvas');c.width=w;c.height=h;c.getContext('2d').drawImage(img,0,0,w,h);c.toBlob(cb,'image/png')};
+ const img=new Image();img.onload=()=>{const c=document.createElement('canvas');c.width=w;c.height=h;c.getContext('2d').drawImage(img,0,0,w,h);c.toBlob(b=>pngDpi(b,w/w0).then(cb),'image/png')};
  img.src=URL.createObjectURL(new Blob([ser(o)],{type:'image/svg+xml'}))}
 // ---- PDF drill template, 1:1 (one sheet, or tiled on Letter / A4 with overlap and alignment marks); one set per row
 function pdfPages(L,r,label){const H=holes(L,r),Wmm=L.W*MMI,Hmm=L.H*MMI,paper=$('pp').value,one=paper==='one',mg=one?12:4,pt=v=>(v*72/MMI).toFixed(2),dia=HD.diameters_mm;

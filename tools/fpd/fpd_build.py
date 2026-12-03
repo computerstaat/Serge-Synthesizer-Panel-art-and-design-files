@@ -15,7 +15,9 @@ Options (edit SETTINGS below or panels.json):
 import json
 import os
 import sys
+import struct
 import time
+import zlib
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -103,9 +105,39 @@ def _add_print(fpd, png, x, y, scale, ref=4):
     return name, _bbox(r) or _bbox(fpd.call("get_element_bounding_box", {"element": name}))
 
 
+def set_png_dpi(png, w):
+    """Make the PNG's stored resolution (pHYs) say exactly how many pixels per inch it has across the plate width w (mm).
+    The print always covers the whole plate, so this is right whatever dpi it was rendered at. Without it Front Panel Designer
+    guesses the resolution (PNGs saved from a browser have none), and a 400 dpi print came in 1.33x too big."""
+    with open(png, "rb") as f:
+        data = f.read()
+    if data[:8] != b"\x89PNG\r\n\x1a\n" or data[12:16] != b"IHDR":
+        log("   (print is not a PNG, resolution left as is)")
+        return
+    px = struct.unpack(">I", data[16:20])[0]
+    dpi = px * 25.4 / w
+    ppm = int(round(dpi / 0.0254))
+    out, pos = [data[:8]], 8
+    while pos < len(data):                         # copy every chunk except an old pHYs; put the new one after IHDR
+        n = struct.unpack(">I", data[pos:pos + 4])[0]
+        kind = data[pos + 4:pos + 8]
+        end = pos + 12 + n
+        if kind != b"pHYs":
+            out.append(data[pos:end])
+        if kind == b"IHDR":
+            body = b"pHYs" + struct.pack(">IIB", ppm, ppm, 1)
+            out.append(struct.pack(">I", 9) + body + struct.pack(">I", zlib.crc32(body) & 0xFFFFFFFF))
+        pos = end
+    with open(png, "wb") as f:
+        f.write(b"".join(out))
+    log("   print %d px wide over %.1f mm = %.1f dpi" % (px, w, dpi))
+
+
 def place_print(fpd, png, w, h):
-    """Import the PNG once, lined up with the plate, at true size: Front Panel Designer reads the 600 dpi from the file, so scale 1.0
-    is real size. (Its reported bounding box for print graphics is not reliable, so it is only logged.)"""
+    """Import the PNG once, lined up with the plate, at true size: set_png_dpi stores the dpi that makes the image exactly
+    as wide as the plate, Front Panel Designer reads it from the file, so scale 1.0 is real size.
+    (Its reported bounding box for print graphics is not reliable, so it is only logged.)"""
+    set_png_dpi(png, w)
     # Anchor = the image's lower-left corner (refPoint 0), placed on the plate origin (0, 0). Front Panel Designer
     # put a centre-anchored import on the origin, so the lower-left anchor lines the artwork up with the plate.
     name, bb = _add_print(fpd, png, 0.0, 0.0, 1.0, ref=0)
