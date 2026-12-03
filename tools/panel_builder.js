@@ -40,17 +40,28 @@ function holes(L,r){const out=[],miss=[],Hmm=L.H*MMI,Wmm=L.W*MMI;
  return{list:out,miss}}
 function footer(){const v=$('ft').value;return v==='custom'?$('ftc').value.trim():v}
 function el(n,a,p){const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
-async function svg(mode,only){const L=layout(),idx=only==null?[...Array(L.n).keys()]:[only],TH=L.H*idx.length,
-  o=el('svg',{xmlns:NS,'xmlns:xlink':'http://www.w3.org/1999/xlink','xmlns:inkscape':INK,width:L.W+'in',height:TH+'in',viewBox:'0 0 '+L.W*D+' '+TH*D});
- const dark=$('bg').value==='#000000',ink=dark?'#fff':'#1d1d1b';
- if(mode==='art'&&$('bg').value!=='none')el('rect',{width:'100%',height:'100%',fill:$('bg').value},o);
- const keep=mode==='fpe'?['Linework']:['Linework','Jacks/Knobs'];   /* one background for the whole panel, no per-module sheet edges */
+async function svg(mode,only){const L=layout(),idx=only==null?[...Array(L.n).keys()]:[only],TH=L.H*idx.length,W=L.W*D,Hh=TH*D,
+  o=el('svg',{xmlns:NS,'xmlns:xlink':'http://www.w3.org/1999/xlink','xmlns:inkscape':INK,width:L.W+'in',height:TH+'in',viewBox:'0 0 '+W+' '+Hh});
+ /* Background: raw = bare (silver) aluminium with the linework printed in black ink.
+    black = the Cal Arts black Serge style: black ink over the whole plate with the linework knocked out, so the graphics are bare silver. */
+ const dark=$('bg').value==='black',SILVER='#c5c7c9',INKC='#1d1d1b',box={x:0,y:0,width:W,height:Hh},defs=el('defs',{},o);
+ const f=el('filter',Object.assign({id:'pb-ink',filterUnits:'userSpaceOnUse','color-interpolation-filters':'sRGB'},box),defs);
+ el('feColorMatrix',{type:'matrix',values:'0 0 0 0 0.114 0 0 0 0 0.114 0 0 0 0 0.106 -0.299 -0.587 -0.114 1 0'},f);   /* dark ink stays, white = unprinted */
+ if(mode==='art')el('rect',Object.assign({fill:SILVER},box),o);
+ let line;
+ if(dark){line=el('mask',Object.assign({id:'pb-ko',maskUnits:'userSpaceOnUse'},box),defs);el('rect',Object.assign({fill:'#fff'},box),line)}
+ else line=el('g',{id:'layer-Linework',filter:'url(#pb-ink)'},o);
+ const parts=[];   /* jack and knob pictures go on top of the print, preview only */
  for(const[k,r]of idx.entries()){const y0=k*L.H;
-  for(const[i,x]of L.rs[r].pos){const m=M[i],t=await get(m);o.appendChild(document.importNode(nest(t,x*D,(y0+(L.H-m.h)/2)*D,m,keep),true))}
+  for(const[i,x]of L.rs[r].pos){const m=M[i],t=await get(m),Y=(y0+(L.H-m.h)/2)*D;
+   line.appendChild(document.importNode(nest(t,x*D,Y,m,['Linework']),true));
+   if(mode==='art')parts.push(document.importNode(nest(t,x*D,Y,m,['Jacks/Knobs']),true))}
   const ft=footer();
-  if(ft){const t=el('text',{x:L.W*D-52.1,y:y0*D+663.5,style:'font-size:24px;font-family:Futura,"Century Gothic",sans-serif;text-anchor:end;fill:'+ink+';letter-spacing:0.8px'},o);t.textContent=ft}
-  if(mode==='art'){
-   if($('fr').checked)el('rect',{x:.5,y:y0*D+.5,width:L.W*D-1,height:L.H*D-1,fill:'none',stroke:dark?'#888':'#000','stroke-width':1},o);
+  if(ft){const t=el('text',{x:W-52.1,y:y0*D+663.5,style:'font-size:24px;font-family:Futura,"Century Gothic",sans-serif;text-anchor:end;fill:'+INKC+';letter-spacing:0.8px'},line);t.textContent=ft}}
+ if(dark){const g=el('g',{id:'layer-Print'},o);el('rect',Object.assign({fill:'#000',mask:'url(#pb-ko)'},box),g)}
+ if(mode==='art'){const g=el('g',{id:'layer-Jacks-Knobs'},o);for(const p of parts)g.appendChild(p);
+  for(const[k,r]of idx.entries()){const y0=k*L.H;
+   if($('fr').checked)el('rect',{x:.5,y:y0*D+.5,width:W-1,height:L.H*D-1,fill:'none',stroke:dark?'#888':'#000','stroke-width':1},o);
    const g=el('g',{id:'layer-XXX-'+(r+1)},o);g.setAttributeNS(INK,'inkscape:groupmode','layer');g.setAttributeNS(INK,'inkscape:label','XXX');
    const kk=D/MMI;
    for(const h of holes(L,r).list){const X=h[1]*kk,Y=y0*D+(L.H*MMI-h[2])*kk,a=(h[0]==='mount'?3:2)*kk;
@@ -81,7 +92,7 @@ async function draw(){const two=nr()>1;$('rowpick').style.display=two?'':'none';
  const bs=[...new Set(all().map(i=>M[i].b).filter(Boolean))];
  $('bp').innerHTML=bs.length?'<p class="meter"><b>Build these modules:</b> '+bs.map(b=>'<a href="Modules/'+b+'.html">'+(M.find(m=>m.b===b).n)+'</a> (<a href="Modules/BOM/'+b+'.csv">BOM</a>)').join(' &middot; ')+'</p>':'';
  const enc=l=>l.map(i=>M[i].n).join(',');
- history.replaceState(null,'','#w='+$('pw').value+'&m='+enc(rows[0])+(two?'&r=2&m2='+enc(rows[1]):'')+($('ft').value?'&f='+encodeURIComponent(footer()):''))}
+ history.replaceState(null,'','#w='+$('pw').value+'&m='+enc(rows[0])+(two?'&r=2&m2='+enc(rows[1]):'')+($('bg').value==='black'?'&b=black':'')+($('ft').value?'&f='+encodeURIComponent(footer()):''))}
 const ser=o=>'<?xml version="1.0" encoding="UTF-8"?>\n'+new XMLSerializer().serializeToString(o);
 function save(blob,name){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000)}
 function nm(){return($('nm').value.trim()||'Serge_panel').replace(/[^\w.-]+/g,'_')}
@@ -154,11 +165,12 @@ async function fpdKit(){const L=layout(),n=nm(),te=new TextEncoder(),kit='tools/
  const um=[...new Set(miss)];
  f.push({name:n+'/README.txt',data:te.encode(['Front Panel Express kit for '+n.replace(/_/g,' ')+', made with Build a panel on the Serge DIY site.','',
   'What is here','  '+n+'.json       the size of '+(L.n>1?'each panel ('+L.n+' rows)':'the panel')+' and every drill hole (mm, from the lower-left corner)',
-  '  *_FPE.png    the print artwork (linework only), placed over the whole plate',
+  '  *_FPE.png    the print artwork, placed over the whole plate: '+($('bg').value==='black'?'black ink everywhere except the linework (Cal Arts black style), so the graphics are bare silver':'the linework in black ink on the bare (silver) aluminium'),
   '  fpd_build.py, fpd_client.py   the script that drives Front Panel Designer','',
   'How to make the .fpd file'+(L.n>1?'s':''),'  1. Install Front Panel Designer (frontpanelexpress.com) and open it. Its built-in MCP server must be on (port 5757).',
   '  2. Mac: double-click "Build panel (Mac).command" (the first time, right-click > Open).','     Windows: double-click "Build panel (Windows).bat". Needs Python 3 (python.org).',
   '     Or in a terminal, in this folder:  python3 fpd_build.py "'+n+'.json"','  3. The .fpd '+(L.n>1?'files are':'file is')+' saved in this folder. Open in Front Panel Designer, check, and order.','',
+  'The panel is natural (silver) anodized aluminium; only black ink is printed, so the white-ink print options can stay off.',
   'Banana jacks get a double-D hole (8.33 mm across the round sides, 6.35 mm across the flats). Edit SETTINGS in fpd_build.py to change the material, colour or hole style.',
   um.length?'\nNOTE: no drill data yet for '+um.join(', ')+'; add their holes by hand in Front Panel Designer.':'',
   'Check every hole against your own parts before ordering.'].join('\r\n'))});
@@ -215,5 +227,6 @@ for(const b of document.querySelectorAll('#rowpick button'))b.onclick=()=>{ar=+b
 const h=new URLSearchParams(location.hash.slice(1)),dec=v=>v?v.split(',').map(n=>M.findIndex(m=>m.s===n||m.n===n)).filter(i=>i>=0):[];
 rows[0]=dec(h.get('m'));rows[1]=dec(h.get('m2'));if(h.get('r')==='2')$('rw').value='2';
 if(h.get('w'))$('pw').value=h.get('w');
+if(h.get('b')==='black')$('bg').value='black';
 if(h.get('f')){const f=h.get('f');if([...$('ft').options].some(o=>o.value===f))$('ft').value=f;else{$('ft').value='custom';$('ftc').value=f;$('ftc').style.display=''}}
 lib();draw();
