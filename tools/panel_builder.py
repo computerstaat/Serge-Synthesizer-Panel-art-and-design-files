@@ -90,7 +90,7 @@ def body(root, thumb, links):
             '<option value="17" selected>17" full panel</option><option value="7.875">7 7/8" M-Class</option><option value="4.25">4.25" quarter panel</option>'
             '<option value="custom">Custom...</option></select></label><input id="cw" type="number" step="0.25" min="1" value="12" style="display:none;width:80px" aria-label="Custom width in inches">'
             
-            '<label>Background <select id="bg"><option value="#ffffff">White</option><option value="#000000">Black</option><option value="none">None</option></select></label>'
+            '<label>Background <select id="bg"><option value="raw">Raw (silver aluminium)</option><option value="black">Black (Cal Arts style)</option></select></label>'
             '<label>Rows <select id="rw"><option value="1">1</option><option value="2">2 (stacked)</option></select></label>'
             '<span id="rowpick" style="display:none">Add to <button class="chip" data-r="0">Row 1</button><button class="chip" data-r="1">Row 2</button></span>'
             '<label>Footer <select id="ft"><option value="">None</option><option>SERGE MODULAR</option><option>CATGIRL SYNTH</option>'
@@ -105,6 +105,7 @@ def body(root, thumb, links):
             '<button class="btn" id="df">Front Panel Express kit (.zip)</button><button class="btn" id="bm">Parts for this panel (.zip)</button><button class="btn" id="dp">Preview (.png)</button><span class="muted" id="hc"></span></div>'
             '<ul class="how"><li><b>Artwork:</b> one SVG for the whole panel, with Background, Linework and Jacks/Knobs layers from each module, plus one '
             'XXX layer of drill marks for the whole panel. The modules\' own drill marks and mounting crosses are left out.</li>'
+            '<li><b>Background:</b> <i>Raw</i> prints the linework in black on bare silver aluminium. <i>Black</i> is the Cal Arts black Serge style: black ink over the whole plate with the linework left unprinted, so the graphics show as bare silver.</li>'
             '<li><b>Drill template:</b> every hole of the whole panel at drill size, to print at 100%% and tape to the blank. A 50 mm bar checks the scale. Tiled sheets overlap by 15 mm and are numbered.</li>'
             '<li><b>Parts for this panel:</b> a Mouser BOM-tool upload file and a Tayda list (pots and knobs, with links) for each chosen module, '
             'so each can be checked on its own, plus the same parts added up for the whole panel (Ken Stone boards with their sub-boards; '
