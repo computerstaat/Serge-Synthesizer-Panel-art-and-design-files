@@ -441,25 +441,7 @@
    <switch id="switch46612-7-6-2-2-6-30-s5" transform="matrix(1.304124,0,0,1.3024402,68.638173,488.71778)" style="display:inline;stroke-width:0.767293">
     <g id="g46610-1-8-0-1-0-8-s5" adobe:extraneous="self" style="stroke-width:0.767293">
      <g id="g46608-6-9-1-2-2-5-s5" style="stroke-width:0.767293">
-      <circle id="circle46574-9-7-1-3-6-0-s5" r="18.000999" cy="20.947001" cx="20.981001" stroke-width="0.25" stroke="#000000" fill="#ffffff" />
-      <circle id="circle46576-1-6-2-7-9-7-s5" r="16.878" cy="20.947001" cx="20.981001" stroke-width="0.125" stroke="#ffffff" />
-      <g id="g46604-3-2-4-7-0-5-s5" style="stroke-width:0.767293">
-       <defs id="defs46580-4-2-5-6-2-79-s5">
-        <circle r="18.024" cy="20.926001" cx="20.975" id="circle26-s5" />
-       </defs>
-       <clipPath id="clipPath46584-5-2-2-1-2-3-s5">
-        <use id="use46582-1-1-3-9-1-7-s5" xlink:href="#XMLID_1_" x="0" y="0" width="100%" height="100%" />
-       </clipPath>
-       <circle id="circle46586-8-7-2-9-7-9-s5" r="2.7720001" cy="21.007999" cx="38.997002" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <path id="path46588-5-4-3-7-9-97-s5" d="m 2.887,23.613 c 1.531,0.006 2.777,-1.229 2.785,-2.759 0.008,-1.532 -1.227,-2.78 -2.76,-2.788 -1.531,-0.005 -2.777,1.23 -2.787,2.763 -0.006,1.528 1.229,2.777 2.762,2.784 z" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" inkscape:connector-curvature="0" />
-       <circle id="circle46590-5-0-1-9-8-9-s5" r="2.7720001" cy="38.932999" cx="20.892" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46592-9-2-1-0-7-9-s5" r="2.7720001" cy="2.8970001" cx="21.059999" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46594-8-1-9-6-6-8-s5" r="2.7720001" cy="8.2489996" cx="33.745998" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46596-3-8-8-5-2-8-s5" r="2.7720001" cy="33.693001" cx="33.661999" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46598-9-1-0-1-8-5-s5" r="2.7720001" cy="33.59" cx="8.1459999" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46600-8-6-9-7-3-5-s5" r="2.773" cy="8.1040001" cx="8.302" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <use id="use46602-7-3-5-9-8-7-s5" stroke="#ffffff" fill="none" xlink:href="#XMLID_1_" x="0" y="0" width="100%" height="100%" style="stroke-width:0.767293" />
-      </g>
+      <path d="M 3.175,23.605 A 2.772,2.772 0 0 0 3.202,18.078 A 18,18 0 0 1 6.506,10.219 A 2.772,2.772 0 0 0 10.437,6.333 A 18,18 0 0 1 18.295,3.127 A 2.772,2.772 0 0 0 23.823,3.153 A 18,18 0 0 1 31.651,6.434 A 2.772,2.772 0 0 0 35.545,10.357 A 18,18 0 0 1 38.774,18.243 A 2.772,2.772 0 0 0 38.749,23.771 A 18,18 0 0 1 35.473,31.594 A 2.772,2.772 0 0 0 31.552,35.491 A 18,18 0 0 1 23.657,38.725 A 2.772,2.772 0 0 0 18.129,38.700 A 18,18 0 0 1 10.258,35.388 A 2.772,2.772 0 0 0 6.375,31.454 A 18,18 0 0 1 3.175,23.605 Z" fill="#000000" stroke="#ffffff" stroke-width="1.15" stroke-linejoin="round" />
       <line id="line46606-2-6-2-7-4-5-s5" y2="20.940001" x2="20.983999" y1="27.909" x1="37.585999" stroke="#ffffff" fill="none" style="stroke-width:0.767293" transform="rotate(187.229 20.984 20.940)" />
      </g>
     </g>
@@ -479,25 +461,7 @@
    <switch id="switch46612-7-6-2-2-6-30-s10" transform="matrix(1.304124,0,0,1.3024402,68.638173,488.71778)" style="display:inline;stroke-width:0.767293">
     <g id="g46610-1-8-0-1-0-8-s10" adobe:extraneous="self" style="stroke-width:0.767293">
      <g id="g46608-6-9-1-2-2-5-s10" style="stroke-width:0.767293">
-      <circle id="circle46574-9-7-1-3-6-0-s10" r="18.000999" cy="20.947001" cx="20.981001" stroke-width="0.25" stroke="#000000" fill="#ffffff" />
-      <circle id="circle46576-1-6-2-7-9-7-s10" r="16.878" cy="20.947001" cx="20.981001" stroke-width="0.125" stroke="#ffffff" />
-      <g id="g46604-3-2-4-7-0-5-s10" style="stroke-width:0.767293">
-       <defs id="defs46580-4-2-5-6-2-79-s10">
-        <circle r="18.024" cy="20.926001" cx="20.975" id="circle26-s10" />
-       </defs>
-       <clipPath id="clipPath46584-5-2-2-1-2-3-s10">
-        <use id="use46582-1-1-3-9-1-7-s10" xlink:href="#XMLID_1_" x="0" y="0" width="100%" height="100%" />
-       </clipPath>
-       <circle id="circle46586-8-7-2-9-7-9-s10" r="2.7720001" cy="21.007999" cx="38.997002" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <path id="path46588-5-4-3-7-9-97-s10" d="m 2.887,23.613 c 1.531,0.006 2.777,-1.229 2.785,-2.759 0.008,-1.532 -1.227,-2.78 -2.76,-2.788 -1.531,-0.005 -2.777,1.23 -2.787,2.763 -0.006,1.528 1.229,2.777 2.762,2.784 z" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" inkscape:connector-curvature="0" />
-       <circle id="circle46590-5-0-1-9-8-9-s10" r="2.7720001" cy="38.932999" cx="20.892" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46592-9-2-1-0-7-9-s10" r="2.7720001" cy="2.8970001" cx="21.059999" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46594-8-1-9-6-6-8-s10" r="2.7720001" cy="8.2489996" cx="33.745998" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46596-3-8-8-5-2-8-s10" r="2.7720001" cy="33.693001" cx="33.661999" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46598-9-1-0-1-8-5-s10" r="2.7720001" cy="33.59" cx="8.1459999" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46600-8-6-9-7-3-5-s10" r="2.773" cy="8.1040001" cx="8.302" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <use id="use46602-7-3-5-9-8-7-s10" stroke="#ffffff" fill="none" xlink:href="#XMLID_1_" x="0" y="0" width="100%" height="100%" style="stroke-width:0.767293" />
-      </g>
+      <path d="M 3.175,23.605 A 2.772,2.772 0 0 0 3.202,18.078 A 18,18 0 0 1 6.506,10.219 A 2.772,2.772 0 0 0 10.437,6.333 A 18,18 0 0 1 18.295,3.127 A 2.772,2.772 0 0 0 23.823,3.153 A 18,18 0 0 1 31.651,6.434 A 2.772,2.772 0 0 0 35.545,10.357 A 18,18 0 0 1 38.774,18.243 A 2.772,2.772 0 0 0 38.749,23.771 A 18,18 0 0 1 35.473,31.594 A 2.772,2.772 0 0 0 31.552,35.491 A 18,18 0 0 1 23.657,38.725 A 2.772,2.772 0 0 0 18.129,38.700 A 18,18 0 0 1 10.258,35.388 A 2.772,2.772 0 0 0 6.375,31.454 A 18,18 0 0 1 3.175,23.605 Z" fill="#000000" stroke="#ffffff" stroke-width="1.15" stroke-linejoin="round" />
       <line id="line46606-2-6-2-7-4-5-s10" y2="20.940001" x2="20.983999" y1="27.909" x1="37.585999" stroke="#ffffff" fill="none" style="stroke-width:0.767293" transform="rotate(187.229 20.984 20.940)" />
      </g>
     </g>
@@ -517,25 +481,7 @@
    <switch id="switch46612-7-6-2-2-6-30-s15" transform="matrix(1.304124,0,0,1.3024402,68.638173,488.71778)" style="display:inline;stroke-width:0.767293">
     <g id="g46610-1-8-0-1-0-8-s15" adobe:extraneous="self" style="stroke-width:0.767293">
      <g id="g46608-6-9-1-2-2-5-s15" style="stroke-width:0.767293">
-      <circle id="circle46574-9-7-1-3-6-0-s15" r="18.000999" cy="20.947001" cx="20.981001" stroke-width="0.25" stroke="#000000" fill="#ffffff" />
-      <circle id="circle46576-1-6-2-7-9-7-s15" r="16.878" cy="20.947001" cx="20.981001" stroke-width="0.125" stroke="#ffffff" />
-      <g id="g46604-3-2-4-7-0-5-s15" style="stroke-width:0.767293">
-       <defs id="defs46580-4-2-5-6-2-79-s15">
-        <circle r="18.024" cy="20.926001" cx="20.975" id="circle26-s15" />
-       </defs>
-       <clipPath id="clipPath46584-5-2-2-1-2-3-s15">
-        <use id="use46582-1-1-3-9-1-7-s15" xlink:href="#XMLID_1_" x="0" y="0" width="100%" height="100%" />
-       </clipPath>
-       <circle id="circle46586-8-7-2-9-7-9-s15" r="2.7720001" cy="21.007999" cx="38.997002" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <path id="path46588-5-4-3-7-9-97-s15" d="m 2.887,23.613 c 1.531,0.006 2.777,-1.229 2.785,-2.759 0.008,-1.532 -1.227,-2.78 -2.76,-2.788 -1.531,-0.005 -2.777,1.23 -2.787,2.763 -0.006,1.528 1.229,2.777 2.762,2.784 z" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" inkscape:connector-curvature="0" />
-       <circle id="circle46590-5-0-1-9-8-9-s15" r="2.7720001" cy="38.932999" cx="20.892" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46592-9-2-1-0-7-9-s15" r="2.7720001" cy="2.8970001" cx="21.059999" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46594-8-1-9-6-6-8-s15" r="2.7720001" cy="8.2489996" cx="33.745998" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46596-3-8-8-5-2-8-s15" r="2.7720001" cy="33.693001" cx="33.661999" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46598-9-1-0-1-8-5-s15" r="2.7720001" cy="33.59" cx="8.1459999" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46600-8-6-9-7-3-5-s15" r="2.773" cy="8.1040001" cx="8.302" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <use id="use46602-7-3-5-9-8-7-s15" stroke="#ffffff" fill="none" xlink:href="#XMLID_1_" x="0" y="0" width="100%" height="100%" style="stroke-width:0.767293" />
-      </g>
+      <path d="M 3.175,23.605 A 2.772,2.772 0 0 0 3.202,18.078 A 18,18 0 0 1 6.506,10.219 A 2.772,2.772 0 0 0 10.437,6.333 A 18,18 0 0 1 18.295,3.127 A 2.772,2.772 0 0 0 23.823,3.153 A 18,18 0 0 1 31.651,6.434 A 2.772,2.772 0 0 0 35.545,10.357 A 18,18 0 0 1 38.774,18.243 A 2.772,2.772 0 0 0 38.749,23.771 A 18,18 0 0 1 35.473,31.594 A 2.772,2.772 0 0 0 31.552,35.491 A 18,18 0 0 1 23.657,38.725 A 2.772,2.772 0 0 0 18.129,38.700 A 18,18 0 0 1 10.258,35.388 A 2.772,2.772 0 0 0 6.375,31.454 A 18,18 0 0 1 3.175,23.605 Z" fill="#000000" stroke="#ffffff" stroke-width="1.15" stroke-linejoin="round" />
       <line id="line46606-2-6-2-7-4-5-s15" y2="20.940001" x2="20.983999" y1="27.909" x1="37.585999" stroke="#ffffff" fill="none" style="stroke-width:0.767293" transform="rotate(187.229 20.984 20.940)" />
      </g>
     </g>
@@ -608,25 +554,7 @@
    <switch id="switch46612-7-6-2-2-6-30-s31" transform="matrix(1.304124,0,0,1.3024402,68.638173,488.71778)" style="display:inline;stroke-width:0.767293">
     <g id="g46610-1-8-0-1-0-8-s31" adobe:extraneous="self" style="stroke-width:0.767293">
      <g id="g46608-6-9-1-2-2-5-s31" style="stroke-width:0.767293">
-      <circle id="circle46574-9-7-1-3-6-0-s31" r="18.000999" cy="20.947001" cx="20.981001" stroke-width="0.25" stroke="#000000" fill="#ffffff" />
-      <circle id="circle46576-1-6-2-7-9-7-s31" r="16.878" cy="20.947001" cx="20.981001" stroke-width="0.125" stroke="#ffffff" />
-      <g id="g46604-3-2-4-7-0-5-s31" style="stroke-width:0.767293">
-       <defs id="defs46580-4-2-5-6-2-79-s31">
-        <circle r="18.024" cy="20.926001" cx="20.975" id="circle26-s31" />
-       </defs>
-       <clipPath id="clipPath46584-5-2-2-1-2-3-s31">
-        <use id="use46582-1-1-3-9-1-7-s31" xlink:href="#XMLID_1_" x="0" y="0" width="100%" height="100%" />
-       </clipPath>
-       <circle id="circle46586-8-7-2-9-7-9-s31" r="2.7720001" cy="21.007999" cx="38.997002" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <path id="path46588-5-4-3-7-9-97-s31" d="m 2.887,23.613 c 1.531,0.006 2.777,-1.229 2.785,-2.759 0.008,-1.532 -1.227,-2.78 -2.76,-2.788 -1.531,-0.005 -2.777,1.23 -2.787,2.763 -0.006,1.528 1.229,2.777 2.762,2.784 z" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" inkscape:connector-curvature="0" />
-       <circle id="circle46590-5-0-1-9-8-9-s31" r="2.7720001" cy="38.932999" cx="20.892" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46592-9-2-1-0-7-9-s31" r="2.7720001" cy="2.8970001" cx="21.059999" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46594-8-1-9-6-6-8-s31" r="2.7720001" cy="8.2489996" cx="33.745998" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46596-3-8-8-5-2-8-s31" r="2.7720001" cy="33.693001" cx="33.661999" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46598-9-1-0-1-8-5-s31" r="2.7720001" cy="33.59" cx="8.1459999" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46600-8-6-9-7-3-5-s31" r="2.773" cy="8.1040001" cx="8.302" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <use id="use46602-7-3-5-9-8-7-s31" stroke="#ffffff" fill="none" xlink:href="#XMLID_1_" x="0" y="0" width="100%" height="100%" style="stroke-width:0.767293" />
-      </g>
+      <path d="M 3.175,23.605 A 2.772,2.772 0 0 0 3.202,18.078 A 18,18 0 0 1 6.506,10.219 A 2.772,2.772 0 0 0 10.437,6.333 A 18,18 0 0 1 18.295,3.127 A 2.772,2.772 0 0 0 23.823,3.153 A 18,18 0 0 1 31.651,6.434 A 2.772,2.772 0 0 0 35.545,10.357 A 18,18 0 0 1 38.774,18.243 A 2.772,2.772 0 0 0 38.749,23.771 A 18,18 0 0 1 35.473,31.594 A 2.772,2.772 0 0 0 31.552,35.491 A 18,18 0 0 1 23.657,38.725 A 2.772,2.772 0 0 0 18.129,38.700 A 18,18 0 0 1 10.258,35.388 A 2.772,2.772 0 0 0 6.375,31.454 A 18,18 0 0 1 3.175,23.605 Z" fill="#000000" stroke="#ffffff" stroke-width="1.15" stroke-linejoin="round" />
       <line id="line46606-2-6-2-7-4-5-s31" y2="20.940001" x2="20.983999" y1="27.909" x1="37.585999" stroke="#ffffff" fill="none" style="stroke-width:0.767293" transform="rotate(247.229 20.984 20.940)" />
      </g>
     </g>
@@ -708,25 +636,7 @@
    <switch id="switch46612-7-6-2-2-6-30-s42" transform="matrix(1.304124,0,0,1.3024402,68.638173,488.71778)" style="display:inline;stroke-width:0.767293">
     <g id="g46610-1-8-0-1-0-8-s42" adobe:extraneous="self" style="stroke-width:0.767293">
      <g id="g46608-6-9-1-2-2-5-s42" style="stroke-width:0.767293">
-      <circle id="circle46574-9-7-1-3-6-0-s42" r="18.000999" cy="20.947001" cx="20.981001" stroke-width="0.25" stroke="#000000" fill="#ffffff" />
-      <circle id="circle46576-1-6-2-7-9-7-s42" r="16.878" cy="20.947001" cx="20.981001" stroke-width="0.125" stroke="#ffffff" />
-      <g id="g46604-3-2-4-7-0-5-s42" style="stroke-width:0.767293">
-       <defs id="defs46580-4-2-5-6-2-79-s42">
-        <circle r="18.024" cy="20.926001" cx="20.975" id="circle26-s42" />
-       </defs>
-       <clipPath id="clipPath46584-5-2-2-1-2-3-s42">
-        <use id="use46582-1-1-3-9-1-7-s42" xlink:href="#XMLID_1_" x="0" y="0" width="100%" height="100%" />
-       </clipPath>
-       <circle id="circle46586-8-7-2-9-7-9-s42" r="2.7720001" cy="21.007999" cx="38.997002" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <path id="path46588-5-4-3-7-9-97-s42" d="m 2.887,23.613 c 1.531,0.006 2.777,-1.229 2.785,-2.759 0.008,-1.532 -1.227,-2.78 -2.76,-2.788 -1.531,-0.005 -2.777,1.23 -2.787,2.763 -0.006,1.528 1.229,2.777 2.762,2.784 z" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" inkscape:connector-curvature="0" />
-       <circle id="circle46590-5-0-1-9-8-9-s42" r="2.7720001" cy="38.932999" cx="20.892" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46592-9-2-1-0-7-9-s42" r="2.7720001" cy="2.8970001" cx="21.059999" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46594-8-1-9-6-6-8-s42" r="2.7720001" cy="8.2489996" cx="33.745998" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46596-3-8-8-5-2-8-s42" r="2.7720001" cy="33.693001" cx="33.661999" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46598-9-1-0-1-8-5-s42" r="2.7720001" cy="33.59" cx="8.1459999" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46600-8-6-9-7-3-5-s42" r="2.773" cy="8.1040001" cx="8.302" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <use id="use46602-7-3-5-9-8-7-s42" stroke="#ffffff" fill="none" xlink:href="#XMLID_1_" x="0" y="0" width="100%" height="100%" style="stroke-width:0.767293" />
-      </g>
+      <path d="M 3.175,23.605 A 2.772,2.772 0 0 0 3.202,18.078 A 18,18 0 0 1 6.506,10.219 A 2.772,2.772 0 0 0 10.437,6.333 A 18,18 0 0 1 18.295,3.127 A 2.772,2.772 0 0 0 23.823,3.153 A 18,18 0 0 1 31.651,6.434 A 2.772,2.772 0 0 0 35.545,10.357 A 18,18 0 0 1 38.774,18.243 A 2.772,2.772 0 0 0 38.749,23.771 A 18,18 0 0 1 35.473,31.594 A 2.772,2.772 0 0 0 31.552,35.491 A 18,18 0 0 1 23.657,38.725 A 2.772,2.772 0 0 0 18.129,38.700 A 18,18 0 0 1 10.258,35.388 A 2.772,2.772 0 0 0 6.375,31.454 A 18,18 0 0 1 3.175,23.605 Z" fill="#000000" stroke="#ffffff" stroke-width="1.15" stroke-linejoin="round" />
       <line id="line46606-2-6-2-7-4-5-s42" y2="20.940001" x2="20.983999" y1="27.909" x1="37.585999" stroke="#ffffff" fill="none" style="stroke-width:0.767293" transform="rotate(187.229 20.984 20.940)" />
      </g>
     </g>
@@ -736,25 +646,7 @@
    <switch id="switch46612-7-6-2-2-6-30-s45" transform="matrix(1.304124,0,0,1.3024402,68.638173,488.71778)" style="display:inline;stroke-width:0.767293">
     <g id="g46610-1-8-0-1-0-8-s45" adobe:extraneous="self" style="stroke-width:0.767293">
      <g id="g46608-6-9-1-2-2-5-s45" style="stroke-width:0.767293">
-      <circle id="circle46574-9-7-1-3-6-0-s45" r="18.000999" cy="20.947001" cx="20.981001" stroke-width="0.25" stroke="#000000" fill="#ffffff" />
-      <circle id="circle46576-1-6-2-7-9-7-s45" r="16.878" cy="20.947001" cx="20.981001" stroke-width="0.125" stroke="#ffffff" />
-      <g id="g46604-3-2-4-7-0-5-s45" style="stroke-width:0.767293">
-       <defs id="defs46580-4-2-5-6-2-79-s45">
-        <circle r="18.024" cy="20.926001" cx="20.975" id="circle26-s45" />
-       </defs>
-       <clipPath id="clipPath46584-5-2-2-1-2-3-s45">
-        <use id="use46582-1-1-3-9-1-7-s45" xlink:href="#XMLID_1_" x="0" y="0" width="100%" height="100%" />
-       </clipPath>
-       <circle id="circle46586-8-7-2-9-7-9-s45" r="2.7720001" cy="21.007999" cx="38.997002" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <path id="path46588-5-4-3-7-9-97-s45" d="m 2.887,23.613 c 1.531,0.006 2.777,-1.229 2.785,-2.759 0.008,-1.532 -1.227,-2.78 -2.76,-2.788 -1.531,-0.005 -2.777,1.23 -2.787,2.763 -0.006,1.528 1.229,2.777 2.762,2.784 z" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" inkscape:connector-curvature="0" />
-       <circle id="circle46590-5-0-1-9-8-9-s45" r="2.7720001" cy="38.932999" cx="20.892" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46592-9-2-1-0-7-9-s45" r="2.7720001" cy="2.8970001" cx="21.059999" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46594-8-1-9-6-6-8-s45" r="2.7720001" cy="8.2489996" cx="33.745998" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46596-3-8-8-5-2-8-s45" r="2.7720001" cy="33.693001" cx="33.661999" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46598-9-1-0-1-8-5-s45" r="2.7720001" cy="33.59" cx="8.1459999" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46600-8-6-9-7-3-5-s45" r="2.773" cy="8.1040001" cx="8.302" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <use id="use46602-7-3-5-9-8-7-s45" stroke="#ffffff" fill="none" xlink:href="#XMLID_1_" x="0" y="0" width="100%" height="100%" style="stroke-width:0.767293" />
-      </g>
+      <path d="M 3.175,23.605 A 2.772,2.772 0 0 0 3.202,18.078 A 18,18 0 0 1 6.506,10.219 A 2.772,2.772 0 0 0 10.437,6.333 A 18,18 0 0 1 18.295,3.127 A 2.772,2.772 0 0 0 23.823,3.153 A 18,18 0 0 1 31.651,6.434 A 2.772,2.772 0 0 0 35.545,10.357 A 18,18 0 0 1 38.774,18.243 A 2.772,2.772 0 0 0 38.749,23.771 A 18,18 0 0 1 35.473,31.594 A 2.772,2.772 0 0 0 31.552,35.491 A 18,18 0 0 1 23.657,38.725 A 2.772,2.772 0 0 0 18.129,38.700 A 18,18 0 0 1 10.258,35.388 A 2.772,2.772 0 0 0 6.375,31.454 A 18,18 0 0 1 3.175,23.605 Z" fill="#000000" stroke="#ffffff" stroke-width="1.15" stroke-linejoin="round" />
       <line id="line46606-2-6-2-7-4-5-s45" y2="20.940001" x2="20.983999" y1="27.909" x1="37.585999" stroke="#ffffff" fill="none" style="stroke-width:0.767293" transform="rotate(187.229 20.984 20.940)" />
      </g>
     </g>
@@ -764,25 +656,7 @@
    <switch id="switch46612-7-6-2-2-6-30-s48" transform="matrix(1.304124,0,0,1.3024402,68.638173,488.71778)" style="display:inline;stroke-width:0.767293">
     <g id="g46610-1-8-0-1-0-8-s48" adobe:extraneous="self" style="stroke-width:0.767293">
      <g id="g46608-6-9-1-2-2-5-s48" style="stroke-width:0.767293">
-      <circle id="circle46574-9-7-1-3-6-0-s48" r="18.000999" cy="20.947001" cx="20.981001" stroke-width="0.25" stroke="#000000" fill="#ffffff" />
-      <circle id="circle46576-1-6-2-7-9-7-s48" r="16.878" cy="20.947001" cx="20.981001" stroke-width="0.125" stroke="#ffffff" />
-      <g id="g46604-3-2-4-7-0-5-s48" style="stroke-width:0.767293">
-       <defs id="defs46580-4-2-5-6-2-79-s48">
-        <circle r="18.024" cy="20.926001" cx="20.975" id="circle26-s48" />
-       </defs>
-       <clipPath id="clipPath46584-5-2-2-1-2-3-s48">
-        <use id="use46582-1-1-3-9-1-7-s48" xlink:href="#XMLID_1_" x="0" y="0" width="100%" height="100%" />
-       </clipPath>
-       <circle id="circle46586-8-7-2-9-7-9-s48" r="2.7720001" cy="21.007999" cx="38.997002" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <path id="path46588-5-4-3-7-9-97-s48" d="m 2.887,23.613 c 1.531,0.006 2.777,-1.229 2.785,-2.759 0.008,-1.532 -1.227,-2.78 -2.76,-2.788 -1.531,-0.005 -2.777,1.23 -2.787,2.763 -0.006,1.528 1.229,2.777 2.762,2.784 z" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" inkscape:connector-curvature="0" />
-       <circle id="circle46590-5-0-1-9-8-9-s48" r="2.7720001" cy="38.932999" cx="20.892" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46592-9-2-1-0-7-9-s48" r="2.7720001" cy="2.8970001" cx="21.059999" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46594-8-1-9-6-6-8-s48" r="2.7720001" cy="8.2489996" cx="33.745998" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46596-3-8-8-5-2-8-s48" r="2.7720001" cy="33.693001" cx="33.661999" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46598-9-1-0-1-8-5-s48" r="2.7720001" cy="33.59" cx="8.1459999" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46600-8-6-9-7-3-5-s48" r="2.773" cy="8.1040001" cx="8.302" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <use id="use46602-7-3-5-9-8-7-s48" stroke="#ffffff" fill="none" xlink:href="#XMLID_1_" x="0" y="0" width="100%" height="100%" style="stroke-width:0.767293" />
-      </g>
+      <path d="M 3.175,23.605 A 2.772,2.772 0 0 0 3.202,18.078 A 18,18 0 0 1 6.506,10.219 A 2.772,2.772 0 0 0 10.437,6.333 A 18,18 0 0 1 18.295,3.127 A 2.772,2.772 0 0 0 23.823,3.153 A 18,18 0 0 1 31.651,6.434 A 2.772,2.772 0 0 0 35.545,10.357 A 18,18 0 0 1 38.774,18.243 A 2.772,2.772 0 0 0 38.749,23.771 A 18,18 0 0 1 35.473,31.594 A 2.772,2.772 0 0 0 31.552,35.491 A 18,18 0 0 1 23.657,38.725 A 2.772,2.772 0 0 0 18.129,38.700 A 18,18 0 0 1 10.258,35.388 A 2.772,2.772 0 0 0 6.375,31.454 A 18,18 0 0 1 3.175,23.605 Z" fill="#000000" stroke="#ffffff" stroke-width="1.15" stroke-linejoin="round" />
       <line id="line46606-2-6-2-7-4-5-s48" y2="20.940001" x2="20.983999" y1="27.909" x1="37.585999" stroke="#ffffff" fill="none" style="stroke-width:0.767293" transform="rotate(187.229 20.984 20.940)" />
      </g>
     </g>
@@ -792,25 +666,7 @@
    <switch id="switch46612-7-6-2-2-6-30-s51" transform="matrix(1.304124,0,0,1.3024402,68.638173,488.71778)" style="display:inline;stroke-width:0.767293">
     <g id="g46610-1-8-0-1-0-8-s51" adobe:extraneous="self" style="stroke-width:0.767293">
      <g id="g46608-6-9-1-2-2-5-s51" style="stroke-width:0.767293">
-      <circle id="circle46574-9-7-1-3-6-0-s51" r="18.000999" cy="20.947001" cx="20.981001" stroke-width="0.25" stroke="#000000" fill="#ffffff" />
-      <circle id="circle46576-1-6-2-7-9-7-s51" r="16.878" cy="20.947001" cx="20.981001" stroke-width="0.125" stroke="#ffffff" />
-      <g id="g46604-3-2-4-7-0-5-s51" style="stroke-width:0.767293">
-       <defs id="defs46580-4-2-5-6-2-79-s51">
-        <circle r="18.024" cy="20.926001" cx="20.975" id="circle26-s51" />
-       </defs>
-       <clipPath id="clipPath46584-5-2-2-1-2-3-s51">
-        <use id="use46582-1-1-3-9-1-7-s51" xlink:href="#XMLID_1_" x="0" y="0" width="100%" height="100%" />
-       </clipPath>
-       <circle id="circle46586-8-7-2-9-7-9-s51" r="2.7720001" cy="21.007999" cx="38.997002" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <path id="path46588-5-4-3-7-9-97-s51" d="m 2.887,23.613 c 1.531,0.006 2.777,-1.229 2.785,-2.759 0.008,-1.532 -1.227,-2.78 -2.76,-2.788 -1.531,-0.005 -2.777,1.23 -2.787,2.763 -0.006,1.528 1.229,2.777 2.762,2.784 z" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" inkscape:connector-curvature="0" />
-       <circle id="circle46590-5-0-1-9-8-9-s51" r="2.7720001" cy="38.932999" cx="20.892" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46592-9-2-1-0-7-9-s51" r="2.7720001" cy="2.8970001" cx="21.059999" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46594-8-1-9-6-6-8-s51" r="2.7720001" cy="8.2489996" cx="33.745998" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46596-3-8-8-5-2-8-s51" r="2.7720001" cy="33.693001" cx="33.661999" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46598-9-1-0-1-8-5-s51" r="2.7720001" cy="33.59" cx="8.1459999" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46600-8-6-9-7-3-5-s51" r="2.773" cy="8.1040001" cx="8.302" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <use id="use46602-7-3-5-9-8-7-s51" stroke="#ffffff" fill="none" xlink:href="#XMLID_1_" x="0" y="0" width="100%" height="100%" style="stroke-width:0.767293" />
-      </g>
+      <path d="M 3.175,23.605 A 2.772,2.772 0 0 0 3.202,18.078 A 18,18 0 0 1 6.506,10.219 A 2.772,2.772 0 0 0 10.437,6.333 A 18,18 0 0 1 18.295,3.127 A 2.772,2.772 0 0 0 23.823,3.153 A 18,18 0 0 1 31.651,6.434 A 2.772,2.772 0 0 0 35.545,10.357 A 18,18 0 0 1 38.774,18.243 A 2.772,2.772 0 0 0 38.749,23.771 A 18,18 0 0 1 35.473,31.594 A 2.772,2.772 0 0 0 31.552,35.491 A 18,18 0 0 1 23.657,38.725 A 2.772,2.772 0 0 0 18.129,38.700 A 18,18 0 0 1 10.258,35.388 A 2.772,2.772 0 0 0 6.375,31.454 A 18,18 0 0 1 3.175,23.605 Z" fill="#000000" stroke="#ffffff" stroke-width="1.15" stroke-linejoin="round" />
       <line id="line46606-2-6-2-7-4-5-s51" y2="20.940001" x2="20.983999" y1="27.909" x1="37.585999" stroke="#ffffff" fill="none" style="stroke-width:0.767293" transform="rotate(187.229 20.984 20.940)" />
      </g>
     </g>
@@ -820,25 +676,7 @@
    <switch id="switch46612-7-6-2-2-6-30-s54" transform="matrix(1.304124,0,0,1.3024402,68.638173,488.71778)" style="display:inline;stroke-width:0.767293">
     <g id="g46610-1-8-0-1-0-8-s54" adobe:extraneous="self" style="stroke-width:0.767293">
      <g id="g46608-6-9-1-2-2-5-s54" style="stroke-width:0.767293">
-      <circle id="circle46574-9-7-1-3-6-0-s54" r="18.000999" cy="20.947001" cx="20.981001" stroke-width="0.25" stroke="#000000" fill="#ffffff" />
-      <circle id="circle46576-1-6-2-7-9-7-s54" r="16.878" cy="20.947001" cx="20.981001" stroke-width="0.125" stroke="#ffffff" />
-      <g id="g46604-3-2-4-7-0-5-s54" style="stroke-width:0.767293">
-       <defs id="defs46580-4-2-5-6-2-79-s54">
-        <circle r="18.024" cy="20.926001" cx="20.975" id="circle26-s54" />
-       </defs>
-       <clipPath id="clipPath46584-5-2-2-1-2-3-s54">
-        <use id="use46582-1-1-3-9-1-7-s54" xlink:href="#XMLID_1_" x="0" y="0" width="100%" height="100%" />
-       </clipPath>
-       <circle id="circle46586-8-7-2-9-7-9-s54" r="2.7720001" cy="21.007999" cx="38.997002" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <path id="path46588-5-4-3-7-9-97-s54" d="m 2.887,23.613 c 1.531,0.006 2.777,-1.229 2.785,-2.759 0.008,-1.532 -1.227,-2.78 -2.76,-2.788 -1.531,-0.005 -2.777,1.23 -2.787,2.763 -0.006,1.528 1.229,2.777 2.762,2.784 z" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" inkscape:connector-curvature="0" />
-       <circle id="circle46590-5-0-1-9-8-9-s54" r="2.7720001" cy="38.932999" cx="20.892" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46592-9-2-1-0-7-9-s54" r="2.7720001" cy="2.8970001" cx="21.059999" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46594-8-1-9-6-6-8-s54" r="2.7720001" cy="8.2489996" cx="33.745998" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46596-3-8-8-5-2-8-s54" r="2.7720001" cy="33.693001" cx="33.661999" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46598-9-1-0-1-8-5-s54" r="2.7720001" cy="33.59" cx="8.1459999" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46600-8-6-9-7-3-5-s54" r="2.773" cy="8.1040001" cx="8.302" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <use id="use46602-7-3-5-9-8-7-s54" stroke="#ffffff" fill="none" xlink:href="#XMLID_1_" x="0" y="0" width="100%" height="100%" style="stroke-width:0.767293" />
-      </g>
+      <path d="M 3.175,23.605 A 2.772,2.772 0 0 0 3.202,18.078 A 18,18 0 0 1 6.506,10.219 A 2.772,2.772 0 0 0 10.437,6.333 A 18,18 0 0 1 18.295,3.127 A 2.772,2.772 0 0 0 23.823,3.153 A 18,18 0 0 1 31.651,6.434 A 2.772,2.772 0 0 0 35.545,10.357 A 18,18 0 0 1 38.774,18.243 A 2.772,2.772 0 0 0 38.749,23.771 A 18,18 0 0 1 35.473,31.594 A 2.772,2.772 0 0 0 31.552,35.491 A 18,18 0 0 1 23.657,38.725 A 2.772,2.772 0 0 0 18.129,38.700 A 18,18 0 0 1 10.258,35.388 A 2.772,2.772 0 0 0 6.375,31.454 A 18,18 0 0 1 3.175,23.605 Z" fill="#000000" stroke="#ffffff" stroke-width="1.15" stroke-linejoin="round" />
       <line id="line46606-2-6-2-7-4-5-s54" y2="20.940001" x2="20.983999" y1="27.909" x1="37.585999" stroke="#ffffff" fill="none" style="stroke-width:0.767293" transform="rotate(187.229 20.984 20.940)" />
      </g>
     </g>
@@ -848,25 +686,7 @@
    <switch id="switch46612-7-6-2-2-6-30-s57" transform="matrix(1.304124,0,0,1.3024402,68.638173,488.71778)" style="display:inline;stroke-width:0.767293">
     <g id="g46610-1-8-0-1-0-8-s57" adobe:extraneous="self" style="stroke-width:0.767293">
      <g id="g46608-6-9-1-2-2-5-s57" style="stroke-width:0.767293">
-      <circle id="circle46574-9-7-1-3-6-0-s57" r="18.000999" cy="20.947001" cx="20.981001" stroke-width="0.25" stroke="#000000" fill="#ffffff" />
-      <circle id="circle46576-1-6-2-7-9-7-s57" r="16.878" cy="20.947001" cx="20.981001" stroke-width="0.125" stroke="#ffffff" />
-      <g id="g46604-3-2-4-7-0-5-s57" style="stroke-width:0.767293">
-       <defs id="defs46580-4-2-5-6-2-79-s57">
-        <circle r="18.024" cy="20.926001" cx="20.975" id="circle26-s57" />
-       </defs>
-       <clipPath id="clipPath46584-5-2-2-1-2-3-s57">
-        <use id="use46582-1-1-3-9-1-7-s57" xlink:href="#XMLID_1_" x="0" y="0" width="100%" height="100%" />
-       </clipPath>
-       <circle id="circle46586-8-7-2-9-7-9-s57" r="2.7720001" cy="21.007999" cx="38.997002" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <path id="path46588-5-4-3-7-9-97-s57" d="m 2.887,23.613 c 1.531,0.006 2.777,-1.229 2.785,-2.759 0.008,-1.532 -1.227,-2.78 -2.76,-2.788 -1.531,-0.005 -2.777,1.23 -2.787,2.763 -0.006,1.528 1.229,2.777 2.762,2.784 z" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" inkscape:connector-curvature="0" />
-       <circle id="circle46590-5-0-1-9-8-9-s57" r="2.7720001" cy="38.932999" cx="20.892" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46592-9-2-1-0-7-9-s57" r="2.7720001" cy="2.8970001" cx="21.059999" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46594-8-1-9-6-6-8-s57" r="2.7720001" cy="8.2489996" cx="33.745998" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46596-3-8-8-5-2-8-s57" r="2.7720001" cy="33.693001" cx="33.661999" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46598-9-1-0-1-8-5-s57" r="2.7720001" cy="33.59" cx="8.1459999" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <circle id="circle46600-8-6-9-7-3-5-s57" r="2.773" cy="8.1040001" cx="8.302" stroke-width="0.25" stroke="#ffffff" fill="#ffffff" clip-path="url(#XMLID_3_-2-2-8-3-0-1-2)" />
-       <use id="use46602-7-3-5-9-8-7-s57" stroke="#ffffff" fill="none" xlink:href="#XMLID_1_" x="0" y="0" width="100%" height="100%" style="stroke-width:0.767293" />
-      </g>
+      <path d="M 3.175,23.605 A 2.772,2.772 0 0 0 3.202,18.078 A 18,18 0 0 1 6.506,10.219 A 2.772,2.772 0 0 0 10.437,6.333 A 18,18 0 0 1 18.295,3.127 A 2.772,2.772 0 0 0 23.823,3.153 A 18,18 0 0 1 31.651,6.434 A 2.772,2.772 0 0 0 35.545,10.357 A 18,18 0 0 1 38.774,18.243 A 2.772,2.772 0 0 0 38.749,23.771 A 18,18 0 0 1 35.473,31.594 A 2.772,2.772 0 0 0 31.552,35.491 A 18,18 0 0 1 23.657,38.725 A 2.772,2.772 0 0 0 18.129,38.700 A 18,18 0 0 1 10.258,35.388 A 2.772,2.772 0 0 0 6.375,31.454 A 18,18 0 0 1 3.175,23.605 Z" fill="#000000" stroke="#ffffff" stroke-width="1.15" stroke-linejoin="round" />
       <line id="line46606-2-6-2-7-4-5-s57" y2="20.940001" x2="20.983999" y1="27.909" x1="37.585999" stroke="#ffffff" fill="none" style="stroke-width:0.767293" transform="rotate(187.229 20.984 20.940)" />
      </g>
     </g>
