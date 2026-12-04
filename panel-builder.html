@@ -114,7 +114,7 @@ function layoutRow(list){   /* modules step whole columns, so holes land on the 
  for(const i of list){const m=M[i];pos.push([i,j-anchor(m)]);j+=cols(m)}
  return{pos,used:j,first:-0.5}}
 function layout(){const T=target(),rs=rows.slice(0,nr()).map(layoutRow),mu=Math.max(0,...rs.map(r=>r.used)),
-  W=T||Math.max(mu+2*MARGIN,0.5),H=7;
+  W=T||Math.max(mu,1),H=7;   /* Fit to modules: exactly the modules' columns, 1" per column (a 1-column module is a 1" panel) */
  for(const r of rs){const sh=(W-r.used)/2-r.first;for(const p of r.pos)p[1]+=sh}   /* each row centred */
  return{T,W,H,rs,n:rs.length}}
 function holes(L,r){const out=[],miss=[],Hmm=L.H*MMI,Wmm=L.W*MMI;
