@@ -59,7 +59,7 @@ async function svg(mode,only){const L=layout(),idx=only==null?[...Array(L.n).key
  const dark=$('bg').value==='black',SILVER='#c5c7c9',INKC='#1d1d1b',box={x:0,y:0,width:W,height:Hh},defs=el('defs',{},o);
  const f=el('filter',Object.assign({id:'pb-ink',filterUnits:'userSpaceOnUse','color-interpolation-filters':'sRGB'},box),defs);
  el('feColorMatrix',{type:'matrix',values:'0 0 0 0 0.114 0 0 0 0 0.114 0 0 0 0 0.106 -0.299 -0.587 -0.114 1 0'},f);   /* dark ink stays, white = unprinted */
- if(mode!=='fpe')el('rect',Object.assign({fill:SILVER},box),o);
+ if(mode!=='fpe')el('rect',Object.assign({fill:dark?'#ffffff':SILVER},box),o);   /* Black: show the knocked-out lines white, as on the CalArts_*_Black panels */
  let line;
  if(dark){line=el('mask',Object.assign({id:'pb-ko',maskUnits:'userSpaceOnUse'},box),defs);el('rect',Object.assign({fill:'#fff'},box),line)}
  else line=el('g',{id:'layer-Linework',filter:'url(#pb-ink)'},o);
