@@ -21,13 +21,17 @@ function nest(txt,x,y,m,keep){const p='m'+(++uid)+'-';
  for(const g of [...s.children])if(g.tagName==='g'&&lab(g)&&!keep.includes(lab(g)))g.remove();   /* module drill marks (XXX) always go */
  s.setAttribute('x',x);s.setAttribute('y',y);s.setAttribute('width',m.w*D);s.setAttribute('height',m.h*D);return s}
 function target(){const v=$('pw').value;return v==='fit'?null:v==='custom'?(+$('cw').value||17):+v}
-const MARGIN=0.544;   /* side margin of the 17" panels */
-function layoutRow(list){   /* modules sit as on the M-Class and 17" panels: about 2.2 mm between module outlines */
- const G=HD.gap||0.088,pos=[];let x=0,prev=null;
- for(const i of list){const m=M[i],o=m.o||[0,m.w];if(prev)x=prev.x+prev.o[1]+G-o[0];pos.push([i,x]);prev={x,o}}
- const first=list.length?(M[list[0]].o||[0])[0]:0,lm=list.length?M[list[list.length-1]]:null,
-  used=list.length?pos[pos.length-1][1]+(lm.o||[0,lm.w])[1]-first:0;
- return{pos,used,first}}
+const MARGIN=0.5;   /* half a column each side: a 17" panel holds 16 one-inch columns, holes at 1.0" ... 16.0" */
+/* Serge grid: every module is a whole number of 1" columns and its jack columns sit on that 1" grid (rows are 0.75" apart in each
+   module's own drawing). anchor = where the module's first hole column sits, measured from its left edge. */
+function cols(m){return Math.max(1,Math.round(m.w))}
+function anchor(m){const n=cols(m),h=m.k&&HD.modules[m.k];
+ if(h){const xs=h.holes.filter(o=>o[0]!=='mount').map(o=>o[1]/MMI);if(xs.length){const a=Math.min(...xs);if(a>=0.3&&a<=0.7)return a}}
+ return 0.5-(n-m.w)/2}   /* no usable hole data: centre the module in its columns */
+function layoutRow(list){   /* modules step whole columns, so holes land on the 1" grid; column 1's centre is x = 0 here */
+ const pos=[];let j=0;
+ for(const i of list){const m=M[i];pos.push([i,j-anchor(m)]);j+=cols(m)}
+ return{pos,used:j,first:-0.5}}
 function layout(){const T=target(),rs=rows.slice(0,nr()).map(layoutRow),mu=Math.max(0,...rs.map(r=>r.used)),
   W=T||Math.max(mu+2*MARGIN,0.5),H=7;
  for(const r of rs){const sh=(W-r.used)/2-r.first;for(const p of r.pos)p[1]+=sh}   /* each row centred */
@@ -91,7 +95,7 @@ async function draw(){const two=nr()>1;$('rowpick').style.display=two?'':'none';
   list.forEach((i,k)=>g.appendChild(chip(i,r,k)));if(two&&!list.length){const e=document.createElement('small');e.className='muted';e.textContent=' empty';g.appendChild(e)}
   $('sel').appendChild(g)});
  const L=layout(),T=L.T,cnt=all().length,mx=Math.max(0,...L.rs.map(r=>r.used));
- $('meter').innerHTML=cnt?(L.rs.map((r,k)=>(two?'Row '+(k+1)+': ':'Modules: ')+'<b>'+r.used.toFixed(2)+'"</b>'+(T?(' of '+T+'" &middot; '+(r.used>T-2*MARGIN?'<b class="bad">'+(r.used-T+2*MARGIN).toFixed(2)+'" too wide (keep 0.54" each side)</b>':((T-2*MARGIN-r.used).toFixed(2)+'" left'))):'')).join('<br>')+' &middot; '+cnt+' module'+(cnt>1?'s':'')):'';
+ $('meter').innerHTML=cnt?(L.rs.map((r,k)=>(two?'Row '+(k+1)+': ':'Modules: ')+'<b>'+r.used.toFixed(2)+'"</b>'+(T?(' of '+T+'" &middot; '+(r.used>T-2*MARGIN?'<b class="bad">'+(r.used-T+2*MARGIN).toFixed(2)+'" too wide (keep 0.5" each side)</b>':((T-2*MARGIN-r.used).toFixed(2)+'" left'))):'')).join('<br>')+' &middot; '+cnt+' module'+(cnt>1?'s':'')):'';
  const btn=['dl','dp','dd','df','bm'];
  if(!cnt){$('bp').innerHTML='';$('stage').innerHTML='<div class="empty">Click modules on the left to add them to the panel.</div>';btn.forEach(b=>$(b).disabled=true);$('warn').textContent='';$('hc').textContent='';return}
  const o=await svg('view');$('stage').innerHTML='';$('stage').appendChild(o);btn.forEach(b=>$(b).disabled=false);
