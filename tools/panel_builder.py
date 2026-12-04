@@ -112,7 +112,7 @@ def body(root, thumb, links):
             'two of a module doubles the parts) and the parts neither shop stocks.</li>'
             '<li><b>Front Panel Express kit:</b> the hole list, the print artwork and the build script. Open Front Panel Designer, double-click '
             '<i>Build panel</i>, and it saves a ready-to-order <code>.fpd</code> file. Details are in the kit\'s README.</li></ul>'
-            '<div class="note">Modules sit as close together as on the M-Class and 17" panels: about 2.2 mm between module outlines. Modules are 7" tall (Loudest Warning format, 175 mm). Check the result against your own jacks, pots and '
+            '<div class="note">Modules sit on the Serge grid: each takes whole 1" columns, so every jack column lands on a 1" grid (16 columns on a 17" panel, as on the real panels) and the rows keep each module\'s 0.75" spacing. Modules are 7" tall (Loudest Warning format, 175 mm). Check the result against your own jacks, pots and '
             'case before drilling; module widths come from each module\'s artwork. Mixing eras works, but the styles will differ.</div></div></div>'
             '<script type="application/json" id="man">%s</script><script type="application/json" id="holes">%s</script><script>%s</script>') % (
         CSS, "".join('<button class="chip" data-v="%s">%s</button>' % (e, e) for e in eras), json.dumps(man).replace("</", "<\\/"),
