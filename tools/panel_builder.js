@@ -14,19 +14,24 @@ const lab=g=>g.getAttribute('inkscape:label')||'';
 function nest(txt,x,y,m,keep){const p='m'+(++uid)+'-';
  txt=txt.replace(/<\?xml[^>]*>/,'').replace(/<!DOCTYPE[^>]*>/,'')
   .replace(/\bid="([^"]+)"/g,(a,b)=>'id="'+p+b+'"').replace(/url\(#([^)]+)\)/g,(a,b)=>'url(#'+p+b+')')
-  .replace(/href="#([^"]+)"/g,(a,b)=>'href="#'+p+b+'"');
+  .replace(/href="#([^"]+)"/g,(a,b)=>'href="#'+p+b+'"')
+  .replace(/font-style:\s*oblique/g,'font-style:italic');   /* Safari only finds Futura's italic face for italic, not oblique */
  const s=new DOMParser().parseFromString(txt,'image/svg+xml').documentElement;
  for(const n of [...s.getElementsByTagName('sodipodi:namedview')])n.remove();
  for(const g of [...s.children])if(g.tagName==='g'&&lab(g)&&!keep.includes(lab(g)))g.remove();   /* module drill marks (XXX) always go */
  s.setAttribute('x',x);s.setAttribute('y',y);s.setAttribute('width',m.w*D);s.setAttribute('height',m.h*D);return s}
 function target(){const v=$('pw').value;return v==='fit'?null:v==='custom'?(+$('cw').value||17):+v}
-const MARGIN=0.544;   /* side margin of the 17" panels */
-function layoutRow(list){   /* modules sit as on the M-Class and 17" panels: about 2.2 mm between module outlines */
- const G=HD.gap||0.088,pos=[];let x=0,prev=null;
- for(const i of list){const m=M[i],o=m.o||[0,m.w];if(prev)x=prev.x+prev.o[1]+G-o[0];pos.push([i,x]);prev={x,o}}
- const first=list.length?(M[list[0]].o||[0])[0]:0,lm=list.length?M[list[list.length-1]]:null,
-  used=list.length?pos[pos.length-1][1]+(lm.o||[0,lm.w])[1]-first:0;
- return{pos,used,first}}
+const MARGIN=0.5;   /* half a column each side: a 17" panel holds 16 one-inch columns, holes at 1.0" ... 16.0" */
+/* Serge grid: every module is a whole number of 1" columns and its jack columns sit on that 1" grid (rows are 0.75" apart in each
+   module's own drawing). anchor = where the module's first hole column sits, measured from its left edge. */
+function cols(m){return Math.max(1,Math.round(m.w))}
+function anchor(m){const n=cols(m),h=m.k&&HD.modules[m.k];
+ if(h){const xs=h.holes.filter(o=>o[0]!=='mount').map(o=>o[1]/MMI);if(xs.length){const a=Math.min(...xs);if(a>=0.3&&a<=0.7)return a}}
+ return 0.5-(n-m.w)/2}   /* no usable hole data: centre the module in its columns */
+function layoutRow(list){   /* modules step whole columns, so holes land on the 1" grid; column 1's centre is x = 0 here */
+ const pos=[];let j=0;
+ for(const i of list){const m=M[i];pos.push([i,j-anchor(m)]);j+=cols(m)}
+ return{pos,used:j,first:-0.5}}
 function layout(){const T=target(),rs=rows.slice(0,nr()).map(layoutRow),mu=Math.max(0,...rs.map(r=>r.used)),
   W=T||Math.max(mu+2*MARGIN,0.5),H=7;
  for(const r of rs){const sh=(W-r.used)/2-r.first;for(const p of r.pos)p[1]+=sh}   /* each row centred */
@@ -40,6 +45,13 @@ function holes(L,r){const out=[],miss=[],Hmm=L.H*MMI,Wmm=L.W*MMI;
  return{list:out,miss}}
 function footer(){const v=$('ft').value;return v==='custom'?$('ftc').value.trim():v}
 function el(n,a,p){const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+/* Black (Cal Arts) background: black jacks would vanish, so draw them as on the CalArts_*_Black panels:
+   dark grey body (#3a3a3a, rim #6e6e6e) and a lighter inner ring (#8a8a8a). A black jack is the #4d4d4d ring plus the unfilled black-stroked body beside it. */
+function greyJacks(s){for(const r of [...s.querySelectorAll('[style*="#4d4d4d"]')]){
+  r.setAttribute('style',r.getAttribute('style').replace(/#4d4d4d/gi,'#8a8a8a'));
+  const jack=r.parentNode&&r.parentNode.parentNode;if(!jack)continue;
+  for(const b of jack.querySelectorAll('path,circle,ellipse')){const st=b.getAttribute('style')||'';
+   if(/stroke:\s*#000000/i.test(st)&&!/fill:/i.test(st))b.setAttribute('style',st.replace(/stroke:\s*#000000/i,'fill:#3a3a3a;stroke:#6e6e6e'))}}}
 async function svg(mode,only){const L=layout(),idx=only==null?[...Array(L.n).keys()]:[only],TH=L.H*idx.length,W=L.W*D,Hh=TH*D,
   o=el('svg',{xmlns:NS,'xmlns:xlink':'http://www.w3.org/1999/xlink','xmlns:inkscape':INK,width:L.W+'in',height:TH+'in',viewBox:'0 0 '+W+' '+Hh});
  /* Background: raw = bare (silver) aluminium with the linework printed in black ink.
@@ -47,7 +59,7 @@ async function svg(mode,only){const L=layout(),idx=only==null?[...Array(L.n).key
  const dark=$('bg').value==='black',SILVER='#c5c7c9',INKC='#1d1d1b',box={x:0,y:0,width:W,height:Hh},defs=el('defs',{},o);
  const f=el('filter',Object.assign({id:'pb-ink',filterUnits:'userSpaceOnUse','color-interpolation-filters':'sRGB'},box),defs);
  el('feColorMatrix',{type:'matrix',values:'0 0 0 0 0.114 0 0 0 0 0.114 0 0 0 0 0.106 -0.299 -0.587 -0.114 1 0'},f);   /* dark ink stays, white = unprinted */
- if(mode==='art')el('rect',Object.assign({fill:SILVER},box),o);
+ if(mode!=='fpe')el('rect',Object.assign({fill:SILVER},box),o);
  let line;
  if(dark){line=el('mask',Object.assign({id:'pb-ko',maskUnits:'userSpaceOnUse'},box),defs);el('rect',Object.assign({fill:'#fff'},box),line)}
  else line=el('g',{id:'layer-Linework',filter:'url(#pb-ink)'},o);
@@ -55,13 +67,14 @@ async function svg(mode,only){const L=layout(),idx=only==null?[...Array(L.n).key
  for(const[k,r]of idx.entries()){const y0=k*L.H;
   for(const[i,x]of L.rs[r].pos){const m=M[i],t=await get(m),Y=(y0+(L.H-m.h)/2)*D;
    line.appendChild(document.importNode(nest(t,x*D,Y,m,['Linework']),true));
-   if(mode==='art')parts.push(document.importNode(nest(t,x*D,Y,m,['Jacks/Knobs']),true))}
+   if(mode!=='fpe'){const j=nest(t,x*D,Y,m,['Jacks/Knobs']);if(dark)greyJacks(j);parts.push(document.importNode(j,true))}}
   const ft=footer();
   if(ft){const t=el('text',{x:W-52.1,y:y0*D+663.5,style:'font-size:24px;font-family:Futura,"Century Gothic",sans-serif;text-anchor:end;fill:'+INKC+';letter-spacing:0.8px'},line);t.textContent=ft}}
  if(dark){const g=el('g',{id:'layer-Print'},o);el('rect',Object.assign({fill:'#000',mask:'url(#pb-ko)'},box),g)}
- if(mode==='art'){const g=el('g',{id:'layer-Jacks-Knobs'},o);for(const p of parts)g.appendChild(p);
+ if(mode!=='fpe'){const g=el('g',{id:'layer-Jacks-Knobs'},o);for(const p of parts)g.appendChild(p);
   for(const[k,r]of idx.entries()){const y0=k*L.H;
    if($('fr').checked)el('rect',{x:.5,y:y0*D+.5,width:W-1,height:L.H*D-1,fill:'none',stroke:dark?'#888':'#000','stroke-width':1},o);
+   if(mode==='view')continue;   /* on-screen preview: no drill crosses */
    const g=el('g',{id:'layer-XXX-'+(r+1)},o);g.setAttributeNS(INK,'inkscape:groupmode','layer');g.setAttributeNS(INK,'inkscape:label','XXX');
    const kk=D/MMI;
    for(const h of holes(L,r).list){const X=h[1]*kk,Y=y0*D+(L.H*MMI-h[2])*kk,a=(h[0]==='mount'?3:2)*kk;
@@ -82,10 +95,10 @@ async function draw(){const two=nr()>1;$('rowpick').style.display=two?'':'none';
   list.forEach((i,k)=>g.appendChild(chip(i,r,k)));if(two&&!list.length){const e=document.createElement('small');e.className='muted';e.textContent=' empty';g.appendChild(e)}
   $('sel').appendChild(g)});
  const L=layout(),T=L.T,cnt=all().length,mx=Math.max(0,...L.rs.map(r=>r.used));
- $('meter').innerHTML=cnt?(L.rs.map((r,k)=>(two?'Row '+(k+1)+': ':'Modules: ')+'<b>'+r.used.toFixed(2)+'"</b>'+(T?(' of '+T+'" &middot; '+(r.used>T-2*MARGIN?'<b class="bad">'+(r.used-T+2*MARGIN).toFixed(2)+'" too wide (keep 0.54" each side)</b>':((T-2*MARGIN-r.used).toFixed(2)+'" left'))):'')).join('<br>')+' &middot; '+cnt+' module'+(cnt>1?'s':'')):'';
+ $('meter').innerHTML=cnt?(L.rs.map((r,k)=>(two?'Row '+(k+1)+': ':'Modules: ')+'<b>'+r.used.toFixed(2)+'"</b>'+(T?(' of '+T+'" &middot; '+(r.used>T-2*MARGIN?'<b class="bad">'+(r.used-T+2*MARGIN).toFixed(2)+'" too wide (keep 0.5" each side)</b>':((T-2*MARGIN-r.used).toFixed(2)+'" left'))):'')).join('<br>')+' &middot; '+cnt+' module'+(cnt>1?'s':'')):'';
  const btn=['dl','dp','dd','df','bm'];
  if(!cnt){$('bp').innerHTML='';$('stage').innerHTML='<div class="empty">Click modules on the left to add them to the panel.</div>';btn.forEach(b=>$(b).disabled=true);$('warn').textContent='';$('hc').textContent='';return}
- const o=await svg('art');$('stage').innerHTML='';$('stage').appendChild(o);btn.forEach(b=>$(b).disabled=false);
+ const o=await svg('view');$('stage').innerHTML='';$('stage').appendChild(o);btn.forEach(b=>$(b).disabled=false);
  const Hs=L.rs.map((_,r)=>holes(L,r)),miss=[...new Set(Hs.flatMap(h=>h.miss))];
  $('warn').innerHTML=miss.length?'No drill data yet for: <b>'+miss.join(', ')+'</b>. Their holes are missing from the drill template and the Front Panel Express file.':'';
  $('hc').textContent=Hs.reduce((a,h)=>a+h.list.length,0)+' holes';
