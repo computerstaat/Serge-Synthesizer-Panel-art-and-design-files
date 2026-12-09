@@ -1,7 +1,7 @@
 Build option,Section,Type,Value / part,Qty,Notes,Mouser part no.,Mouser link,Unit price
 All builds,Front panel (CGS (Catgirl)),Panel hardware,"Banana jack, blue",2,4 mm,,,
 All builds,Front panel (CGS (Catgirl)),Panel hardware,"Banana jack, red",12,4 mm,,,
-All builds,Front panel (CGS (Catgirl)),Panel hardware,LED,8,,,,
+All builds,Front panel (CGS (Catgirl)),Panel hardware,"LED, 5 mm + lens clip",8,6.35 mm panel hole,,,
 All builds,Front panel (CGS (Catgirl)),Panel hardware,Push button,1,,,,
 All builds,Front panel (CGS (Catgirl)),Panel hardware,Toggle switch,1,type from the board BOM,,,
 All builds,Front panel (CGS (Catgirl)),Panel hardware,Knob,0,one per pot,,,

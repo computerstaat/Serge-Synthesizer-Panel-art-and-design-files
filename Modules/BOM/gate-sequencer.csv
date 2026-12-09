@@ -1,6 +1,6 @@
 Build option,Section,Type,Value / part,Qty,Notes,Mouser part no.,Mouser link,Unit price
 All builds,Front panel (CGS / modern),Panel hardware,"Banana jack, red",13,4 mm,,,
-All builds,Front panel (CGS / modern),Panel hardware,LED,10,,,,
+All builds,Front panel (CGS / modern),Panel hardware,"LED, 5 mm + lens clip",10,6.35 mm panel hole,,,
 All builds,Front panel (CGS / modern),Panel hardware,Push button,3,,,,
 All builds,Front panel (CGS / modern),Panel hardware,Knob,0,one per pot,,,
 Ken Stone CGS89 Gate Sequencer,CGS89 board,Capacitor,10n,1,from https://open4umodular.github.io/synthpanel/modules/cgs89_gate_sequencer.html,810-FG28X7R1H103KNT6,https://www.mouser.com/ProductDetail/810-FG28X7R1H103KNT6,0.23

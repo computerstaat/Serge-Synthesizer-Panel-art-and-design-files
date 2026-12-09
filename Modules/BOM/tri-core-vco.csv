@@ -2,7 +2,7 @@ Build option,Section,Type,Value / part,Qty,Notes,Mouser part no.,Mouser link,Uni
 All builds,"Front panel (Tri-Core VCO (2""))",Panel hardware,"Banana jack, black",3,4 mm,,,
 All builds,"Front panel (Tri-Core VCO (2""))",Panel hardware,"Banana jack, blue",5,4 mm,,,
 All builds,"Front panel (Tri-Core VCO (2""))",Panel hardware,"Banana jack, purple",1,4 mm,,,
-All builds,"Front panel (Tri-Core VCO (2""))",Panel hardware,LED,1,,,,
+All builds,"Front panel (Tri-Core VCO (2""))",Panel hardware,"LED, 5 mm + lens clip",1,6.35 mm panel hole,,,
 All builds,"Front panel (Tri-Core VCO (2""))",Panel hardware,Potentiometer + knob,6,value from the board BOM,,,
 All builds,"Front panel (Tri-Core VCO (2""))",Panel hardware,Toggle switch,1,type from the board BOM,,,
 All builds,"Front panel (Tri-Core VCO (2""))",Panel hardware,Knob,6,one per pot,,,

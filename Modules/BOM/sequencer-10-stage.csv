@@ -1,6 +1,6 @@
 Build option,Section,Type,Value / part,Qty,Notes,Mouser part no.,Mouser link,Unit price
 All builds,Front panel (Paperface (1973)),Panel hardware,"Banana jack, colour not recorded",14,4 mm,,,
-All builds,Front panel (Paperface (1973)),Panel hardware,LED,10,,,,
+All builds,Front panel (Paperface (1973)),Panel hardware,"LED, 5 mm + lens clip",10,6.35 mm panel hole,,,
 All builds,Front panel (Paperface (1973)),Panel hardware,Knob,0,one per pot,,,
 Prism Circuits Sequencer,Prism Sequencer,Capacitor,0.22uF,1,Film 63V 0.22 uF 10% LS=5 mm; from Prism's Mouser cart: https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=92fb38c616,80-82DC3220Z360K,https://www.mouser.com/ProductDetail/80-82DC3220Z360K,0.32
 Prism Circuits Sequencer,Prism Sequencer,Resistor,2k2,10,R 2.2K ohm 1/4W 5%; from Prism's Mouser cart: https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=92fb38c616,603-CFR-25JR-522K2,https://www.mouser.com/ProductDetail/603-CFR-25JR-522K2,0.11

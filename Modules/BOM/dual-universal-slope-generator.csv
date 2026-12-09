@@ -2,7 +2,7 @@ Build option,Section,Type,Value / part,Qty,Notes,Mouser part no.,Mouser link,Uni
 All builds,"Front panel (STS / modern (3""))",Panel hardware,"Banana jack, black",4,4 mm,,,
 All builds,"Front panel (STS / modern (3""))",Panel hardware,"Banana jack, blue",6,4 mm,,,
 All builds,"Front panel (STS / modern (3""))",Panel hardware,"Banana jack, red",4,4 mm,,,
-All builds,"Front panel (STS / modern (3""))",Panel hardware,LED,2,,,,
+All builds,"Front panel (STS / modern (3""))",Panel hardware,"LED, 5 mm + lens clip",2,6.35 mm panel hole,,,
 All builds,"Front panel (STS / modern (3""))",Panel hardware,Potentiometer + knob,6,value from the board BOM,,,
 All builds,"Front panel (STS / modern (3""))",Panel hardware,Toggle switch,2,type from the board BOM,,,
 All builds,"Front panel (STS / modern (3""))",Panel hardware,Knob,6,one per pot,,,

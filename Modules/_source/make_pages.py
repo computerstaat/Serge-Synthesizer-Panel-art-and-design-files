@@ -104,7 +104,7 @@ def hardware(key):
         elif k == "toggle":
             c[("Toggle switch", "type from the board BOM")] += 1
         elif k == "dot":
-            c[("LED", "")] += 1
+            c[("LED, 5 mm + lens clip", "6.35 mm panel hole")] += 1
         elif k == "mount":
             c[("Mounting screw", "panel to rails")] += 1
     return [(part, n, note) for (part, note), n in sorted(c.items())]
