@@ -91,6 +91,7 @@ Drill holes (mm):
 | Toggle | 6.35 |
 | 1/4" jack | 9.5 |
 | LED (5 mm with lens) | 6.35 |
+| Small LED (Sequencer, Master Divider, CGS Custom) | 4.25 |
 | Push button | 7 |
 | Mounting | 3.2 |
 
