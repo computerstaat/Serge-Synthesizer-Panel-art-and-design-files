@@ -2081,6 +2081,14 @@
      "hw": "lw_smoothsts3"
     },
     {
+     "label": "STS / modern, Smooth & Stepped Function Generators as on the CalArts Black Serge (cycle toggle, coupler LED)",
+     "dir": "Modern",
+     "sub": "Module",
+     "file": "Smooth_Stepped_Function_Generators_CalArts",
+     "width": 3,
+     "hw": "lw_smoothsts3_calarts"
+    },
+    {
      "label": "CGS (Catgirl)",
      "dir": "CGS",
      "sub": "",
