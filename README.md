@@ -90,7 +90,7 @@ Drill holes (mm):
 | Banana jack | double-D, 8.33 across the round sides, 6.35 across the flats, flats left and right (Cinch 108-09xx) |
 | Toggle | 6.35 |
 | 1/4" jack | 9.5 |
-| LED | 4.25 |
+| LED (5 mm with lens) | 6.35 |
 | Push button | 7 |
 | Mounting | 3.2 |
 
