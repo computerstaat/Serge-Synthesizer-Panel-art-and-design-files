@@ -1,4 +1,9 @@
 Build option,Section,Type,Value / part,Qty,Notes,Mouser part no.,Mouser link,Unit price
+All builds,"Front panel (STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG))",Panel hardware,"Banana jack, blue",4,4 mm,,,
+All builds,"Front panel (STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG))",Panel hardware,"Banana jack, red",4,4 mm,,,
+All builds,"Front panel (STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG))",Panel hardware,LED,2,,,,
+All builds,"Front panel (STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG))",Panel hardware,Potentiometer + knob,6,value from the board BOM,,,
+All builds,"Front panel (STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG))",Panel hardware,Knob,6,one per pot,,,
 Low-Gain LGE114A Dual Rise/Fall (DTG),Low-Gain LGE114 V2 Main Board,Capacitor,47p,4,"C1,C8,C11,C18; Ceramic Capacitor 5mm LS; from Low-Gain's BOM: https://drive.google.com/file/d/18if0O48smW4wxyMRGW36NnRC-E_nM0zw/view",,,
 Low-Gain LGE114A Dual Rise/Fall (DTG),Low-Gain LGE114 V2 Main Board,Capacitor,10n,2,"C2,C12; Ceramic Capacitor 5mm LS; from Low-Gain's BOM: https://drive.google.com/file/d/18if0O48smW4wxyMRGW36NnRC-E_nM0zw/view",,,
 Low-Gain LGE114A Dual Rise/Fall (DTG),Low-Gain LGE114 V2 Main Board,Capacitor,100n,14,"C3,C4,C5,C6,C7,C13,C14,C15,C16,C17,C21,C22,C25,C26; Ceramic Cap 0805/1206; from Low-Gain's BOM: https://drive.google.com/file/d/18if0O48smW4wxyMRGW36NnRC-E_nM0zw/view",,,

@@ -1,4 +1,8 @@
 Build option,Section,Type,Value / part,Qty,Notes,Mouser part no.,Mouser link,Unit price
+All builds,"Front panel (STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG))",Panel hardware,"1/4"" jack",1,,,,
+All builds,"Front panel (STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG))",Panel hardware,"Banana jack, black",4,4 mm,,,
+All builds,"Front panel (STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG))",Panel hardware,Potentiometer + knob,11,value from the board BOM,,,
+All builds,"Front panel (STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG))",Panel hardware,Knob,11,one per pot,,,
 Ken Stone CGS202 Serge Resonant Equalizer,CGS202 board,Capacitor,47pF,2,from https://open4umodular.github.io/synthpanel/modules/cgs202_reseq.html,810-FG28C0G1H470JNT0,https://www.mouser.com/ProductDetail/810-FG28C0G1H470JNT0,0.23
 Ken Stone CGS202 Serge Resonant Equalizer,CGS202 board,Capacitor,220pF,4,from https://open4umodular.github.io/synthpanel/modules/cgs202_reseq.html,810-FG28C0G1H221JNT0,https://www.mouser.com/ProductDetail/810-FG28C0G1H221JNT0,0.23
 Ken Stone CGS202 Serge Resonant Equalizer,CGS202 board,Capacitor,680pF,2,from https://open4umodular.github.io/synthpanel/modules/cgs202_reseq.html,810-FG28C0G1H681JNT0,https://www.mouser.com/ProductDetail/810-FG28C0G1H681JNT0,0.24

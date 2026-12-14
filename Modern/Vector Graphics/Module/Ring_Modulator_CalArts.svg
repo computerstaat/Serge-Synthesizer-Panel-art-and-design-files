@@ -1,0 +1,207 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:adobe="http://ns.adobe.com/AdobeIllustrator/10.0/" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:xlink="http://www.w3.org/1999/xlink" inkscape:version="1.3.2 (091e20e, 2023-11-25)" viewBox="3 0 88.488 661.417" height="6.88976in" width="0.92175in" xml:space="preserve" id="svg-serge" version="1.1">
+ <sodipodi:namedview inkscape:object-paths="true" inkscape:bbox-paths="false" inkscape:snap-smooth-nodes="true" inkscape:guide-bbox="true" inkscape:snap-object-midpoints="true" inkscape:snap-global="true" inkscape:object-nodes="true" inkscape:snap-intersection-paths="true" inkscape:snap-others="false" inkscape:snap-nodes="true" inkscape:snap-bbox-edge-midpoints="true" inkscape:document-units="in" units="in" showguides="false" inkscape:bbox-nodes="false" inkscape:snap-bbox-midpoints="false" inkscape:snap-bbox="true" inkscape:snap-grids="true" inkscape:current-layer="layer-Jacks-Knobs" inkscape:window-maximized="0" inkscape:window-y="33" inkscape:window-x="0" inkscape:cy="348.18698" inkscape:cx="406.41354" inkscape:zoom="1.2794849" showgrid="true" id="namedview-serge" inkscape:window-height="1084" inkscape:window-width="1728" inkscape:pageshadow="2" inkscape:pageopacity="1" guidetolerance="10" gridtolerance="10" objecttolerance="10" borderopacity="1" inkscape:document-rotation="0" bordercolor="#666666" pagecolor="#ffffff" inkscape:showpageshadow="0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1">
+  <inkscape:grid originy="12" dotted="false" empspacing="4" spacingy="12" spacingx="12" units="in" originx="12" id="grid2496" type="xygrid" visible="true" />
+ </sodipodi:namedview>
+ <defs id="defs-serge">
+  <clipPath id="XMLID_3_-2-2-8-3-0-1-2">
+   <use id="use7823-3-2-4-9-0-0" xlink:href="#XMLID_1_" x="0" y="0" width="100%" height="100%" />
+  </clipPath>
+  <circle id="XMLID_1_" cx="20.975" cy="20.926001" r="18.024" />
+  <inkscape:path-effect effect="bspline" id="path-effect32-6" is_visible="true" lpeversion="1.3" weight="33.333333" steps="2" helper_size="0" apply_no_weight="true" apply_with_weight="true" only_selected="false" uniform="false" />
+  <inkscape:path-effect effect="bspline" id="path-effect32-0" is_visible="true" lpeversion="1.3" weight="33.333333" steps="2" helper_size="0" apply_no_weight="true" apply_with_weight="true" only_selected="false" uniform="false" />
+  <clipPath clipPathUnits="userSpaceOnUse" id="clipPath9741-4">
+   <path d="M 0,72 H 72 V 0 H 0 Z" id="path9739-7" inkscape:connector-curvature="0" />
+  </clipPath>
+ </defs>
+ <g id="layer-Background" inkscape:groupmode="layer" inkscape:label="Background" sodipodi:insensitive="true">
+  <rect id="background-white" x="0" y="0" width="94.488" height="661.417" style="fill:#ffffff;fill-opacity:1;stroke:none" />
+  <rect x="3.2" y="0.2" width="88.088" height="661.017" style="fill:none;stroke:#9d9d9c;stroke-width:0.4" />
+ </g>
+ <g id="layer-Linework" inkscape:groupmode="layer" inkscape:label="Linework" transform="translate(-48.7560 -5.2913)">
+  <g id="layer-Linework-shift" transform="translate(-192 0)"><text x="288.0" y="40.0" style="font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15.5px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#1d1d1b;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">RING</text>
+  <path d="M 311.000,634.930 L 322.890,634.930 A 8.8898,8.8898 0 0 0 331.780,626.040 L 331.780,58.320 A 8.8898,8.8898 0 0 0 322.890,49.430 L 253.110,49.430 A 8.8898,8.8898 0 0 0 244.220,58.320 L 244.220,626.040 A 8.8898,8.8898 0 0 0 253.110,634.930 L 265.000,634.930" style="display:inline;fill:none;stroke:#000000;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round" />
+  <text x="288.000" y="639.130" style="font-family:'Futura','Century Gothic','DejaVu Sans',sans-serif;font-weight:bold;font-size:12px;text-anchor:middle;fill:#1d1d1b">serge</text>
+  <text x="288.00" y="120.00" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#1d1d1b;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">OUT</text>
+  <text x="288.00" y="220.80" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#1d1d1b;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">Y</text>
+  <text x="288.00" y="321.60" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#1d1d1b;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">VC-Y</text>
+  <text x="288.00" y="422.40" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#1d1d1b;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">X</text>
+  <text x="288.00" y="523.20" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#1d1d1b;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">VC-X</text>
+  <g transform="translate(-0.000000,201.600000) matrix(1.333333,0.0,0.0,-1.333333,192.0,542.400004)">
+   <path d="m 97.48269,484.45986 c -18.546667,0 -33.578667,14.32267 -33.578667,31.99467 0.0133,2.6 0.35467,5.18267 1.02134,7.69867 -0.25067,-1.49467 -0.38,-3.01067 -0.38534,-4.52667 0,-15.92133 13.328,-28.828 29.770667,-28.828 13.57733,0.0107 25.432,8.912 28.812,21.64133 0.0987,0.176 0.19866,0.35334 0.292,0.536 1.97866,1.85467 3.10933,4.49467 3.10933,7.26534 0,0.25066 -0.016,0.5 -0.036,0.75066 0.45733,2.04134 0.69733,4.13467 0.708,6.23334 0,1.60533 -0.14667,3.20933 -0.41733,4.78666 2.792,-4.75466 4.26666,-10.10933 4.28133,-15.55733 0,-17.66667 -15.036,-31.99467 -33.57733,-31.99467 z" style="display:inline;fill:#333333;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1.33333" id="path46344-1-8-8-2-3-0-s39" inkscape:connector-curvature="0" transform="matrix(0.75000002,0,0,-0.75000002,0,504.00001)" />
+  </g>
+  <text x="314.00" y="628.00" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.31px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#1d1d1b;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">X⊗Y</text>
+  </g></g>
+ <g id="layer-XXX" inkscape:groupmode="layer" inkscape:label="XXX" transform="translate(-48.7560 -5.2913)">
+  <g id="layer-XXX-shift" transform="translate(-192 0)"><g transform="translate(264.000000,72.000000)">
+   <g transform="matrix(1,0,0,1,-0.0,2e-06)">
+    <g id="g7498-s1" transform="matrix(1.3333333,0,0,-1.3333333,-359.99999,324.00009)" inkscape:transform-center-x="95.404231" inkscape:transform-center-y="52.038672">
+     <g transform="matrix(1,0,0,0.997611,0,504)" id="g7488-s1">
+      <path inkscape:connector-curvature="0" id="path7486-s1" style="fill:none;stroke:#1d1d1b;stroke-width:1.80215;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8.82469;stroke-dasharray:none;stroke-opacity:1" d="m 282.828,-265.474 10.344,-10.345" />
+     </g>
+     <g id="g7496-s1">
+      <g id="g7494-s1">
+       <g transform="matrix(1,0,0,0.997611,0,504)" id="g7492-s1">
+        <path inkscape:connector-curvature="0" id="path7490-s1" style="fill:none;stroke:#1d1d1b;stroke-width:1.80215;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8.82469;stroke-dasharray:none;stroke-opacity:1" d="m 293.172,-265.474 -10.344,-10.345" />
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g transform="translate(264.000000,172.800000)">
+   <g transform="matrix(1,0,0,1,-0.0,2e-06)">
+    <g id="g7498-s1" transform="matrix(1.3333333,0,0,-1.3333333,-359.99999,324.00009)" inkscape:transform-center-x="95.404231" inkscape:transform-center-y="52.038672">
+     <g transform="matrix(1,0,0,0.997611,0,504)" id="g7488-s1">
+      <path inkscape:connector-curvature="0" id="path7486-s1" style="fill:none;stroke:#1d1d1b;stroke-width:1.80215;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8.82469;stroke-dasharray:none;stroke-opacity:1" d="m 282.828,-265.474 10.344,-10.345" />
+     </g>
+     <g id="g7496-s1">
+      <g id="g7494-s1">
+       <g transform="matrix(1,0,0,0.997611,0,504)" id="g7492-s1">
+        <path inkscape:connector-curvature="0" id="path7490-s1" style="fill:none;stroke:#1d1d1b;stroke-width:1.80215;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8.82469;stroke-dasharray:none;stroke-opacity:1" d="m 293.172,-265.474 -10.344,-10.345" />
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g transform="translate(264.000000,273.600000)">
+   <g transform="matrix(1,0,0,1,-0.0,2e-06)">
+    <g id="g7498-s1" transform="matrix(1.3333333,0,0,-1.3333333,-359.99999,324.00009)" inkscape:transform-center-x="95.404231" inkscape:transform-center-y="52.038672">
+     <g transform="matrix(1,0,0,0.997611,0,504)" id="g7488-s1">
+      <path inkscape:connector-curvature="0" id="path7486-s1" style="fill:none;stroke:#1d1d1b;stroke-width:1.80215;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8.82469;stroke-dasharray:none;stroke-opacity:1" d="m 282.828,-265.474 10.344,-10.345" />
+     </g>
+     <g id="g7496-s1">
+      <g id="g7494-s1">
+       <g transform="matrix(1,0,0,0.997611,0,504)" id="g7492-s1">
+        <path inkscape:connector-curvature="0" id="path7490-s1" style="fill:none;stroke:#1d1d1b;stroke-width:1.80215;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8.82469;stroke-dasharray:none;stroke-opacity:1" d="m 293.172,-265.474 -10.344,-10.345" />
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g transform="translate(264.000000,374.400000)">
+   <g transform="matrix(1,0,0,1,-0.0,2e-06)">
+    <g id="g7498-s1" transform="matrix(1.3333333,0,0,-1.3333333,-359.99999,324.00009)" inkscape:transform-center-x="95.404231" inkscape:transform-center-y="52.038672">
+     <g transform="matrix(1,0,0,0.997611,0,504)" id="g7488-s1">
+      <path inkscape:connector-curvature="0" id="path7486-s1" style="fill:none;stroke:#1d1d1b;stroke-width:1.80215;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8.82469;stroke-dasharray:none;stroke-opacity:1" d="m 282.828,-265.474 10.344,-10.345" />
+     </g>
+     <g id="g7496-s1">
+      <g id="g7494-s1">
+       <g transform="matrix(1,0,0,0.997611,0,504)" id="g7492-s1">
+        <path inkscape:connector-curvature="0" id="path7490-s1" style="fill:none;stroke:#1d1d1b;stroke-width:1.80215;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8.82469;stroke-dasharray:none;stroke-opacity:1" d="m 293.172,-265.474 -10.344,-10.345" />
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g transform="translate(264.000000,475.200000)">
+   <g transform="matrix(1,0,0,1,-0.0,2e-06)">
+    <g id="g7498-s1" transform="matrix(1.3333333,0,0,-1.3333333,-359.99999,324.00009)" inkscape:transform-center-x="95.404231" inkscape:transform-center-y="52.038672">
+     <g transform="matrix(1,0,0,0.997611,0,504)" id="g7488-s1">
+      <path inkscape:connector-curvature="0" id="path7486-s1" style="fill:none;stroke:#1d1d1b;stroke-width:1.80215;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8.82469;stroke-dasharray:none;stroke-opacity:1" d="m 282.828,-265.474 10.344,-10.345" />
+     </g>
+     <g id="g7496-s1">
+      <g id="g7494-s1">
+       <g transform="matrix(1,0,0,0.997611,0,504)" id="g7492-s1">
+        <path inkscape:connector-curvature="0" id="path7490-s1" style="fill:none;stroke:#1d1d1b;stroke-width:1.80215;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8.82469;stroke-dasharray:none;stroke-opacity:1" d="m 293.172,-265.474 -10.344,-10.345" />
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g transform="translate(264.000000,576.000000)">
+   <g transform="matrix(1,0,0,1,-0.0,2e-06)">
+    <g id="g7498-s1" transform="matrix(1.3333333,0,0,-1.3333333,-359.99999,324.00009)" inkscape:transform-center-x="95.404231" inkscape:transform-center-y="52.038672">
+     <g transform="matrix(1,0,0,0.997611,0,504)" id="g7488-s1">
+      <path inkscape:connector-curvature="0" id="path7486-s1" style="fill:none;stroke:#1d1d1b;stroke-width:1.80215;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8.82469;stroke-dasharray:none;stroke-opacity:1" d="m 282.828,-265.474 10.344,-10.345" />
+     </g>
+     <g id="g7496-s1">
+      <g id="g7494-s1">
+       <g transform="matrix(1,0,0,0.997611,0,504)" id="g7492-s1">
+        <path inkscape:connector-curvature="0" id="path7490-s1" style="fill:none;stroke:#1d1d1b;stroke-width:1.80215;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8.82469;stroke-dasharray:none;stroke-opacity:1" d="m 293.172,-265.474 -10.344,-10.345" />
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  </g></g>
+ <g id="layer-Jacks-Knobs" inkscape:groupmode="layer" inkscape:label="Jacks/Knobs" transform="translate(-48.7560 -5.2913)">
+  <g id="layer-Jacks-Knobs-shift" transform="translate(-192 0)"><g transform="translate(-0.000000,-0.000000)">
+   <g transform="matrix(1,0,0,1,48.016929,-35.92704)">
+    <g style="display:inline;stroke-width:0.772026" transform="matrix(1.2952921,0,0,1.2952935,6.830493,-113.22579)" id="g46548-2-1-0-s33">
+     <g style="stroke-width:0.772026" id="g46542-4-3-17-s33">
+      <path id="path46540-9-1-1-s33" style="stroke:#000000;stroke-width:0.772026" d="M 195.84,180 A 15.84,15.84 0 0 1 180,195.84 15.84,15.84 0 0 1 164.16,180 15.84,15.84 0 0 1 180,164.16 15.84,15.84 0 0 1 195.84,180" inkscape:connector-curvature="0" />
+     </g>
+     <g style="stroke-width:0.772026" id="g46546-3-1-90-s33">
+      <path id="path46544-1-8-4-s33" style="stroke:#4d4d4d;stroke-width:3" d="m 187.2,180 a 7.1999998,7.1999998 0 0 1 -7.2,7.2 7.1999998,7.1999998 0 0 1 -7.2,-7.2 7.1999998,7.1999998 0 0 1 7.2,-7.2 7.1999998,7.1999998 0 0 1 7.2,7.2" inkscape:connector-curvature="0" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g transform="translate(-0.000000,100.800000)">
+   <g transform="matrix(1,0,0,1,48.016929,-35.92704)">
+    <g style="display:inline;stroke-width:0.772026" transform="matrix(1.2952921,0,0,1.2952935,6.830493,-113.22579)" id="g46548-2-1-0-s33">
+     <g style="stroke-width:0.772026" id="g46542-4-3-17-s33">
+      <path id="path46540-9-1-1-s33" style="stroke:#000000;stroke-width:0.772026" d="M 195.84,180 A 15.84,15.84 0 0 1 180,195.84 15.84,15.84 0 0 1 164.16,180 15.84,15.84 0 0 1 180,164.16 15.84,15.84 0 0 1 195.84,180" inkscape:connector-curvature="0" />
+     </g>
+     <g style="stroke-width:0.772026" id="g46546-3-1-90-s33">
+      <path id="path46544-1-8-4-s33" style="stroke:#4d4d4d;stroke-width:3" d="m 187.2,180 a 7.1999998,7.1999998 0 0 1 -7.2,7.2 7.1999998,7.1999998 0 0 1 -7.2,-7.2 7.1999998,7.1999998 0 0 1 7.2,-7.2 7.1999998,7.1999998 0 0 1 7.2,7.2" inkscape:connector-curvature="0" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g transform="translate(192.000000,196.170000)">
+   <g transform="matrix(1,0,0,1,2e-06,5.246801)">
+    <g style="display:inline;stroke-width:0.771779" transform="matrix(1.2957071,0,0,1.2957071,-137.22728,-242.33499)" id="g46558-0-6-5-3-8-8-s6">
+     <g style="stroke-width:0.771779" id="g46552-9-9-6-7-1-4-s6">
+      <path id="path46550-8-0-4-0-6-3-s6" style="fill:#2846aa;stroke:#0000a4;stroke-width:0.771779" d="M 195.84,252 A 15.84,15.84 0 0 1 180,267.84 15.84,15.84 0 0 1 164.16,252 15.84,15.84 0 0 1 180,236.16 15.84,15.84 0 0 1 195.84,252" inkscape:connector-curvature="0" />
+     </g>
+     <g style="stroke-width:0.771779" id="g46556-9-1-8-0-3-1-s6">
+      <path id="path46554-4-0-0-6-8-2-s6" style="stroke:#1e1ec8;stroke-width:3" d="m 187.2,252 a 7.1999998,7.1999998 0 0 1 -7.2,7.2 7.1999998,7.1999998 0 0 1 -7.2,-7.2 7.1999998,7.1999998 0 0 1 7.2,-7.2 7.1999998,7.1999998 0 0 1 7.2,7.2" inkscape:connector-curvature="0" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g transform="translate(-0.000000,302.400000)">
+   <g transform="matrix(1,0,0,1,48.016929,-35.92704)">
+    <g style="display:inline;stroke-width:0.772026" transform="matrix(1.2952921,0,0,1.2952935,6.830493,-113.22579)" id="g46548-2-1-0-s33">
+     <g style="stroke-width:0.772026" id="g46542-4-3-17-s33">
+      <path id="path46540-9-1-1-s33" style="stroke:#000000;stroke-width:0.772026" d="M 195.84,180 A 15.84,15.84 0 0 1 180,195.84 15.84,15.84 0 0 1 164.16,180 15.84,15.84 0 0 1 180,164.16 15.84,15.84 0 0 1 195.84,180" inkscape:connector-curvature="0" />
+     </g>
+     <g style="stroke-width:0.772026" id="g46546-3-1-90-s33">
+      <path id="path46544-1-8-4-s33" style="stroke:#4d4d4d;stroke-width:3" d="m 187.2,180 a 7.1999998,7.1999998 0 0 1 -7.2,7.2 7.1999998,7.1999998 0 0 1 -7.2,-7.2 7.1999998,7.1999998 0 0 1 7.2,-7.2 7.1999998,7.1999998 0 0 1 7.2,7.2" inkscape:connector-curvature="0" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g transform="translate(192.000000,397.770000)">
+   <g transform="matrix(1,0,0,1,2e-06,5.246801)">
+    <g style="display:inline;stroke-width:0.771779" transform="matrix(1.2957071,0,0,1.2957071,-137.22728,-242.33499)" id="g46558-0-6-5-3-8-8-s6">
+     <g style="stroke-width:0.771779" id="g46552-9-9-6-7-1-4-s6">
+      <path id="path46550-8-0-4-0-6-3-s6" style="fill:#2846aa;stroke:#0000a4;stroke-width:0.771779" d="M 195.84,252 A 15.84,15.84 0 0 1 180,267.84 15.84,15.84 0 0 1 164.16,252 15.84,15.84 0 0 1 180,236.16 15.84,15.84 0 0 1 195.84,252" inkscape:connector-curvature="0" />
+     </g>
+     <g style="stroke-width:0.771779" id="g46556-9-1-8-0-3-1-s6">
+      <path id="path46554-4-0-0-6-8-2-s6" style="stroke:#1e1ec8;stroke-width:3" d="m 187.2,252 a 7.1999998,7.1999998 0 0 1 -7.2,7.2 7.1999998,7.1999998 0 0 1 -7.2,-7.2 7.1999998,7.1999998 0 0 1 7.2,-7.2 7.1999998,7.1999998 0 0 1 7.2,7.2" inkscape:connector-curvature="0" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g transform="translate(192.000000,393.403334)">
+   <g transform="matrix(1,0,0,1,0.0,-321.40333)">
+    <switch id="switch46612-7-6-2-2-6-30-s13" transform="matrix(1.304124,0,0,1.3024402,68.638173,488.71778)" style="display:inline;stroke-width:0.767293">
+     <g id="g46610-1-8-0-1-0-8-s13" adobe:extraneous="self" style="stroke-width:0.767293">
+      <g id="g46608-6-9-1-2-2-5-s13" style="stroke-width:0.767293">
+       <path d="M 3.175,23.605 A 2.772,2.772 0 0 0 3.202,18.078 A 18,18 0 0 1 6.506,10.219 A 2.772,2.772 0 0 0 10.437,6.333 A 18,18 0 0 1 18.295,3.127 A 2.772,2.772 0 0 0 23.823,3.153 A 18,18 0 0 1 31.651,6.434 A 2.772,2.772 0 0 0 35.545,10.357 A 18,18 0 0 1 38.774,18.243 A 2.772,2.772 0 0 0 38.749,23.771 A 18,18 0 0 1 35.473,31.594 A 2.772,2.772 0 0 0 31.552,35.491 A 18,18 0 0 1 23.657,38.725 A 2.772,2.772 0 0 0 18.129,38.700 A 18,18 0 0 1 10.258,35.388 A 2.772,2.772 0 0 0 6.375,31.454 A 18,18 0 0 1 3.175,23.605 Z" fill="#000000" stroke="#ffffff" stroke-width="1.15" stroke-linejoin="round" />
+       <line id="line46606-2-6-2-7-4-5-s13" y2="20.940001" x2="20.983999" y1="27.909" x1="37.585999" stroke="#ffffff" fill="none" style="stroke-width:0.767293" transform="rotate(197.229 20.984 20.940)" />
+      </g>
+     </g>
+    </switch>
+   </g>
+  </g>
+  </g></g>
+</svg>

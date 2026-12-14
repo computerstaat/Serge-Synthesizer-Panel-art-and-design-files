@@ -1,4 +1,8 @@
 Build option,Section,Type,Value / part,Qty,Notes,Mouser part no.,Mouser link,Unit price
+All builds,"Front panel (STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG))",Panel hardware,"Banana jack, black",5,4 mm,,,
+All builds,"Front panel (STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG))",Panel hardware,"Banana jack, blue",3,4 mm,,,
+All builds,"Front panel (STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG))",Panel hardware,Potentiometer + knob,5,value from the board BOM,,,
+All builds,"Front panel (STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG))",Panel hardware,Knob,5,one per pot,,,
 Low-Gain LGE111 Slope Filter,Low-Gain LGE111 Main PCB,Capacitor,10u,2,"C1,C7; Electrolytic Capacitor 2mm LS; from Low-Gain's BOM: https://drive.google.com/file/d/1v1yAkfcjfmhtsPAM17l9FFsf1v1S7-L_/view",,,
 Low-Gain LGE111 Slope Filter,Low-Gain LGE111 Main PCB,Capacitor,0805/1206 50V Ceramic,6,"C2,C3,C4,C5,C6,C8; from Low-Gain's BOM: https://drive.google.com/file/d/1v1yAkfcjfmhtsPAM17l9FFsf1v1S7-L_/view",,,
 Low-Gain LGE111 Slope Filter,Low-Gain LGE111 Main PCB,Capacitor,100n,10,"C9,C10,C11,C12; CERAMIC CAP_1206; from Low-Gain's BOM: https://drive.google.com/file/d/1v1yAkfcjfmhtsPAM17l9FFsf1v1S7-L_/view",,,
