@@ -80,6 +80,8 @@ Each SVG has three layers:
 - **Jacks/Knobs**: pictures of the parts, for previewing only.
 - **XXX**: drill marks.
 
+The Cal Arts panels also have a **Mod** layer for each modification fitted on the Cal Arts system (octave switches, cycle switches, extra pots and jacks). Show the Mod layers you build and hide the rest; a stock part that a mod replaces sits in a hidden group that the Mod layer stands in for. Their drill templates mark mod holes in red and the stock holes a mod replaces as dashed.
+
 ## Panel specs
 
 Drill holes (mm):
