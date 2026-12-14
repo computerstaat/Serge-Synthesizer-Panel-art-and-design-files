@@ -21,8 +21,8 @@
   <text x="144.000" y="639.130" style="font-family:'Futura','Century Gothic','DejaVu Sans',sans-serif;font-weight:bold;font-size:12px;text-anchor:middle;fill:#ffffff">serge</text>
   <text x="144.0" y="26.6" style="font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15.5px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">DUAL TRANSIENT</text>
   <text x="144.0" y="40.0" style="font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15.5px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">GENERATOR</text>
-  <text x="144.0" y="405" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">RISE</text>
-  <text x="144.0" y="477" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">FALL</text>
+  <text x="144.0" y="376.00" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">RISE</text>
+  <text x="144.0" y="448.00" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">FALL</text>
   <g transform="matrix(1.333333,0.0,0.0,-1.333333,-96.332287,671.990894)">
    <g id="g7285-s38" clip-path="url(#clipPath9741-4)" transform="translate(107.96703,79.180134)" style="display:inline">
     <g id="g7275-s38" transform="translate(35.376,58.7168)">
@@ -51,8 +51,7 @@
   </g>
   <path d="M 96.000,528.628 L 96.000,573.482" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" />
   <path d="M 192.000,528.628 L 192.000,573.482" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" />
-  <text x="144.0" y="585.66" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">VC</text>
-  <text x="144.0" y="600.46" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">IN</text>
+  <text x="144.0" y="592.26" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">VC</text>
   <text x="336.000" y="639.130" style="font-family:'Futura','Century Gothic','DejaVu Sans',sans-serif;font-weight:bold;font-size:12px;text-anchor:middle;fill:#ffffff">serge</text>
   <text x="336.0" y="40.0" style="font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15.5px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">PRECISION VCO</text>
   <path d="M 244.2200,58.3198 A 8.8898,8.8898 0 0 1 253.1098,49.4300 L 418.8902,49.4300 A 8.8898,8.8898 0 0 1 427.7800,58.3198 L 427.7800,123.1102 A 8.8898,8.8898 0 0 1 418.8902,132.0000 L 344.8898,132.0000 A 8.8898,8.8898 0 0 0 336.0000,140.8898 L 336.0000,195.1102 A 8.8898,8.8898 0 0 1 327.1102,204.0000 L 253.1098,204.0000 A 8.8898,8.8898 0 0 1 244.2200,195.1102 Z" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round" />
@@ -84,10 +83,9 @@
     </g>
    </g>
   </g>
-  <text x="384.0" y="540" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">FINE TUNE</text>
-  <text x="298.0" y="624" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">PITCH</text>
+  <text x="345.0" y="567.0" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">PITCH</text>
   <text x="384.0" y="624" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">SYNC</text>
-  <path d="M 297.493,579.664 L 353.000,515.600" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" />
+  <path d="M 297.500,579.664 L 370.048,495.696" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" />
   <text x="528.000" y="639.130" style="font-family:'Futura','Century Gothic','DejaVu Sans',sans-serif;font-weight:bold;font-size:12px;text-anchor:middle;fill:#ffffff">serge</text>
   <text x="528.0" y="40.0" style="font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15.5px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">PRECISION VCO</text>
   <path d="M 436.2200,58.3198 A 8.8898,8.8898 0 0 1 445.1098,49.4300 L 610.8902,49.4300 A 8.8898,8.8898 0 0 1 619.7800,58.3198 L 619.7800,123.1102 A 8.8898,8.8898 0 0 1 610.8902,132.0000 L 536.8898,132.0000 A 8.8898,8.8898 0 0 0 528.0000,140.8898 L 528.0000,195.1102 A 8.8898,8.8898 0 0 1 519.1102,204.0000 L 445.1098,204.0000 A 8.8898,8.8898 0 0 1 436.2200,195.1102 Z" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round" />
@@ -119,10 +117,9 @@
     </g>
    </g>
   </g>
-  <text x="576.0" y="540" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">FINE TUNE</text>
-  <text x="490.0" y="624" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">PITCH</text>
+  <text x="537.0" y="567.0" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">PITCH</text>
   <text x="576.0" y="624" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">SYNC</text>
-  <path d="M 489.493,579.664 L 545.000,515.600" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" />
+  <path d="M 489.500,579.664 L 562.048,495.696" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" />
   <text x="720.000" y="639.130" style="font-family:'Futura','Century Gothic','DejaVu Sans',sans-serif;font-weight:bold;font-size:12px;text-anchor:middle;fill:#ffffff">serge</text>
   <text x="720.0" y="40.0" style="font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15.5px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">VARIABLE Q VCF</text>
   <path d="M 628.2200,58.3198 A 8.8898,8.8898 0 0 1 637.1098,49.4300 L 802.8902,49.4300 A 8.8898,8.8898 0 0 1 811.7800,58.3198 L 811.7800,195.1102 A 8.8898,8.8898 0 0 1 802.8902,204.0000 L 637.1098,204.0000 A 8.8898,8.8898 0 0 1 628.2200,195.1102 Z" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round" />
@@ -133,7 +130,7 @@
   <text x="768.0" y="192" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">BAND</text>
   <text x="672.0" y="264" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">AGC IN</text>
   <text x="768.0" y="264" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">IN</text>
-  <text x="672.0" y="336" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">TRIG IN</text>
+  <text x="672.0" y="336" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">TRIG</text>
   <text x="768.0" y="336" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">1V/OCT</text>
   <text x="672.0" y="422.5" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">VC Q</text>
   <path d="M 672.000,386.518 L 672.000,406.500" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" />
@@ -158,7 +155,7 @@
    </g>
   </g>
   <text x="672.0" y="624" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">GAIN</text>
-  <text x="768.0" y="624" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">FREQUENCY</text>
+  <text x="768.0" y="556.00" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">FREQUENCY</text>
   <text x="912.000" y="639.130" style="font-family:'Futura','Century Gothic','DejaVu Sans',sans-serif;font-weight:bold;font-size:12px;text-anchor:middle;fill:#ffffff">serge</text>
   <text x="912.0" y="26.6" style="font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">VARIABLE BANDWIDTH</text>
   <text x="912.0" y="40.0" style="font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15.5px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">FILTER</text>
@@ -213,7 +210,7 @@
   <text x="1104.0" y="40.0" style="font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15.5px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">EQUALIZER</text>
   <text x="1028.0" y="69" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">EQ</text>
   <text x="1056.0" y="127" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">OUTPUTS</text>
-  <g transform="rotate(180 1024.000 154.500) rotate(90 1024.0 151)">
+  <g transform="translate(0,16) rotate(180 1024.000 154.500) rotate(90 1024.0 151)">
    <g transform="matrix(1.333333,0.0,0.0,-1.333333,786.317611,738.919869)">
     <g id="g94-8-s173" transform="matrix(0,-0.2521483,0.40636493,0,103.66365,524.9691)" style="display:inline">
      <path style="fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:1.872;stroke-dasharray:none;stroke-opacity:0.988782" d="m 324.00014,197.85367 c 0,0 8.82025,-26.64941 8.82025,-26.64941 0,0 9.17962,26.79574 9.17962,26.79574 z" id="path32-6-s173" inkscape:path-effect="#path-effect32-6" inkscape:original-d="M 324.00014,197.85367 332.82039,171.20426 342.00001,198 Z" />
@@ -283,7 +280,7 @@
    </g>
   </g>
   <text x="1056.0" y="199" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">COMB</text>
-  <g transform="rotate(180 1024.000 229.500) rotate(90 1024.0 233)">
+  <g transform="translate(0,-16) rotate(180 1024.000 229.500) rotate(90 1024.0 233)">
    <g transform="matrix(1.333333,0.0,0.0,-1.333333,781.682388,677.080132)">
     <g id="g94-7-s176" transform="matrix(0,0.2521483,-0.40636493,0,256.33636,249.03092)" style="display:inline">
      <path style="fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:1.872;stroke-dasharray:none;stroke-opacity:0.988782" d="m 324.00014,197.85367 c 0,0 8.82025,-26.64941 8.82025,-26.64941 0,0 9.17962,26.79574 9.17962,26.79574 z" id="path32-9-s176" inkscape:path-effect="#path-effect32-0" inkscape:original-d="M 324.00014,197.85367 332.82039,171.20426 342.00001,198 Z" />
@@ -352,8 +349,8 @@
     </g>
    </g>
   </g>
-  <path d="M 1024.00,158.00 L 1024.00,167.00" style="display:inline;fill:none;stroke:#ffffff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round" transform="rotate(180 1024.000 154.500) " />
-  <path d="M 1024.00,217.00 L 1024.00,226.00" style="display:inline;fill:none;stroke:#ffffff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round" transform="rotate(180 1024.000 229.500) " />
+  <path d="M 1024.00,158.00 L 1024.00,167.00" style="display:inline;fill:none;stroke:#ffffff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round" transform="translate(0,16) rotate(180 1024.000 154.500)" />
+  <path d="M 1024.00,217.00 L 1024.00,226.00" style="display:inline;fill:none;stroke:#ffffff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round" transform="translate(0,-16) rotate(180 1024.000 229.500)" />
   <g transform="matrix(1.333333,0.0,0.0,-1.333333,959.667713,239.990894)">
    <g id="g7285-s178" clip-path="url(#clipPath9741-4)" transform="translate(107.96703,79.180134)" style="display:inline">
     <g id="g7275-s178" transform="translate(35.376,58.7168)">
@@ -494,7 +491,7 @@
    </g>
   </g>
   <text x="1056.0" y="621" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">29</text>
-  <text x="1152.0" y="484" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">IN</text>
+  <text x="1152.0" y="485.0" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">IN</text>
   <g transform="matrix(1.333333,0.0,0.0,-1.333333,1056.0,744.000004)">
    <path d="m 97.48269,484.45986 c -18.546667,0 -33.578667,14.32267 -33.578667,31.99467 0.0133,2.6 0.35467,5.18267 1.02134,7.69867 -0.25067,-1.49467 -0.38,-3.01067 -0.38534,-4.52667 0,-15.92133 13.328,-28.828 29.770667,-28.828 13.57733,0.0107 25.432,8.912 28.812,21.64133 0.0987,0.176 0.19866,0.35334 0.292,0.536 1.97866,1.85467 3.10933,4.49467 3.10933,7.26534 0,0.25066 -0.016,0.5 -0.036,0.75066 0.45733,2.04134 0.69733,4.13467 0.708,6.23334 0,1.60533 -0.14667,3.20933 -0.41733,4.78666 2.792,-4.75466 4.26666,-10.10933 4.28133,-15.55733 0,-17.66667 -15.036,-31.99467 -33.57733,-31.99467 z" style="display:inline;fill:#cccccc;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1.33333" id="path46344-1-8-8-2-3-0-s213" inkscape:connector-curvature="0" transform="matrix(0.75000002,0,0,-0.75000002,0,504.00001)" />
   </g>
@@ -517,18 +514,23 @@
   <text x="1440.010" y="639.130" style="font-family:'Futura','Century Gothic','DejaVu Sans',sans-serif;font-weight:bold;font-size:12px;text-anchor:middle;fill:#ffffff">serge</text>
   <text x="1440.0" y="26.6" style="font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15.5px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">DUAL UNIVERSAL</text>
   <text x="1440.0" y="40.0" style="font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15.5px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">SLOPE GENERATOR</text>
-  <text x="1579.90" y="663.5" style="font-size:24px;font-family:Futura;font-weight:normal;font-style:normal;text-anchor:end;fill:#ffffff;letter-spacing:0.8px">SERGE MODULAR</text>
   <text x="144.00" y="88.00" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">IN</text>
-  <path d="M 131.000,162.000 L 138.000,162.000 L 138.000,150.000 L 150.000,150.000 L 150.000,162.000 L 157.000,162.000" style="display:inline;fill:none;stroke:#ffffff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round" />
   <path d="M 129.000,234.000 L 137.000,234.000 L 144.000,221.000 L 151.000,234.000 L 159.000,234.000" style="display:inline;fill:none;stroke:#ffffff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round" />
-  <path d="M 52.2200,58.3198 A 8.8898,8.8898 0 0 1 61.1098,49.4300 L 226.8902,49.4300 A 8.8898,8.8898 0 0 1 235.7800,58.3198 L 235.7800,103.1102 A 8.8898,8.8898 0 0 1 226.8902,112.0000 L 61.1098,112.0000 A 8.8898,8.8898 0 0 1 52.2200,103.1102 Z" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round" />
-  <path d="M 52.2200,119.5000 L 52.2200,313.1102 A 8.8898,8.8898 0 0 0 61.1098,322.0000 L 226.8902,322.0000 A 8.8898,8.8898 0 0 0 235.7800,313.1102 L 235.7800,119.5000" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round" />
-  <path d="M 912.0000,267.1102 A 8.8898,8.8898 0 0 0 920.8898,276.0000 L 996.2800,276.0000" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round" />
+  <path d="M 744.00,242.60 L 727.00,249.60 Q 721.70,252.00 721.70,258.00 L 721.70,526.50 Q 721.70,533.00 714.40,536.20" style="display:inline;fill:none;stroke:#ffffff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round" />
+  <path d="M 919.5000,276.0000 L 994.8902,276.0000 A 8.8898,8.8898 0 0 0 1003.7800,267.1102 L 1003.7800,211.5000" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round" />
   <path d="M 864.000,342.000 L 864.000,354.000" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round" />
   <path d="M 960.000,342.000 L 960.000,354.000" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round" />
-  <g transform="translate(1248.000000,-2.596666) translate(96.0 0) scale(-1 1) translate(-96.0 0)">
-   <g transform="matrix(1.333333,0.0,0.0,-1.333333,0.0,350.59667)">
-    <path d="m 97.48269,484.45986 c -18.546667,0 -33.578667,14.32267 -33.578667,31.99467 0.0133,2.6 0.35467,5.18267 1.02134,7.69867 -0.25067,-1.49467 -0.38,-3.01067 -0.38534,-4.52667 0,-15.92133 13.328,-28.828 29.770667,-28.828 13.57733,0.0107 25.432,8.912 28.812,21.64133 0.0987,0.176 0.19866,0.35334 0.292,0.536 1.97866,1.85467 3.10933,4.49467 3.10933,7.26534 0,0.25066 -0.016,0.5 -0.036,0.75066 0.45733,2.04134 0.69733,4.13467 0.708,6.23334 0,1.60533 -0.14667,3.20933 -0.41733,4.78666 2.792,-4.75466 4.26666,-10.10933 4.28133,-15.55733 0,-17.66667 -15.036,-31.99467 -33.57733,-31.99467 z" style="display:inline;fill:#cccccc;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1.33333" id="path46344-1-8-8-2-3-0-s12" inkscape:connector-curvature="0" transform="matrix(0.75000002,0,0,-0.75000002,0,504.00001)" />
+  <g transform="translate(288.000000,108.000000) matrix(1.333333,0.0,0.0,-1.333333,863.667713,239.990894)">
+   <g id="g7285-s173" clip-path="url(#clipPath9741-4)" transform="translate(107.96703,79.180134)" style="display:inline">
+    <g id="g7275-s173" transform="translate(35.376,58.7168)">
+     <path d="m 0,0 c -11.559,-0.587 -20.751,-10.145 -20.751,-21.85 0,-6.213 2.595,-11.818 6.755,-15.801 -2.604,-0.934 -3.856,-2.241 -4.209,-5.207 -0.153,-1.282 0.053,-2.19 0.522,-3.475 -5.048,4.906 -8.19,11.765 -8.19,19.361 0,14.534 11.484,26.38 25.873,26.972 z" style="fill:none;stroke:#ffffff;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:146;stroke-dasharray:none;stroke-opacity:1" id="path7273-s173" inkscape:connector-curvature="0" />
+    </g>
+    <g id="g7279-s173" transform="translate(37.4404,58.7168)">
+     <path d="m 0,0 c 11.56,-0.587 20.751,-10.145 20.751,-21.85 0,-6.213 -2.596,-11.818 -6.756,-15.801 2.605,-0.934 3.857,-2.241 4.21,-5.207 0.153,-1.282 -0.053,-2.19 -0.522,-3.475 5.048,4.906 8.19,11.765 8.19,19.361 C 25.873,-12.438 14.389,-0.592 0,0" style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none" id="path7277-s173" inkscape:connector-curvature="0" />
+    </g>
+    <g id="g7283-s173" transform="translate(37.4404,58.7168)">
+     <path d="M -0.84365625,0 C 11.003495,-0.37163658 20.751,-10.145 20.751,-21.85 c 0,-6.213 -2.596,-11.818 -6.756,-15.801 2.605,-0.934 3.857,-2.241 4.21,-5.207 0.153,-1.282 -0.053,-2.19 -0.522,-3.475 5.048,4.906 8.19,11.765 8.19,19.361 0,14.534 -13.236968,25.9492732 -26.71665625,26.972 z" style="fill:none;stroke:#ffffff;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:146;stroke-dasharray:none;stroke-opacity:1" id="path7281-s173" inkscape:connector-curvature="0" sodipodi:nodetypes="cscccsc" />
+    </g>
    </g>
   </g>
   <text x="1344.00" y="126.00" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">RISE</text>
@@ -536,21 +538,28 @@
   <text x="1440.00" y="120.00" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">IN</text>
   <text x="1419.00" y="174.00" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:11.5px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:end;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">VC IN</text>
   <path d="M 1440.000,173.000 L 1440.000,212.000" style="display:inline;fill:none;stroke:#ffffff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round" />
-  <path d="M 1369.000,192.000 L 1440.000,192.000" style="display:inline;fill:none;stroke:#ffffff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round" />
-  <text x="1404.00" y="252.00" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:11.5px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">RISE</text>
+  <path d="M 1386.000,192.000 L 1440.000,192.000" style="display:inline;fill:none;stroke:#ffffff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round" />
+  <text x="1404.00" y="238.00" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:11.5px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">RISE</text>
+  <text x="1476.00" y="238.00" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:11.5px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">FALL</text>
   <text x="1536.00" y="120.00" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">END</text>
   <text x="1536.00" y="192.00" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:11.5px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">OUTPUTS</text>
   <path d="M 1536.000,197.000 L 1536.000,209.000" style="display:inline;fill:none;stroke:#ffffff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round" />
+  <path d="M 1536.000,172.000 L 1536.000,180.000" style="display:inline;fill:none;stroke:#ffffff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round" />
   <text x="1440.00" y="276.00" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:11.5px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">1V/OCT</text>
   <text x="1536.00" y="276.00" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:11.5px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">TRIG IN</text>
-  <path d="M 1579.8100,259.5000 L 1579.8100,295.1102 A 8.8898,8.8898 0 0 1 1570.9202,304.0000 L 1309.0998,304.0000 A 8.8898,8.8898 0 0 1 1300.2100,295.1102 L 1300.2100,58.3198 A 8.8898,8.8898 0 0 1 1309.0998,49.4300 L 1570.9202,49.4300 A 8.8898,8.8898 0 0 1 1579.8100,58.3198 L 1579.8100,243.1102 A 8.8898,8.8898 0 0 1 1570.9202,252.0000 L 1502.8898,252.0000 A 8.8898,8.8898 0 0 1 1494.0000,243.1102 L 1494.0000,56.9300" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round" />
-  <g id="replaced-by-mod-FB-DUSG-lw" style="display:none" inkscape:label="Hidden by mod DUSG feedback pots">
-   <text x="1477.00" y="252.00" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:11.5px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">FALL</text>
-   <text x="1477.00" y="540.00" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:11.5px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">FALL</text>
-  </g>
-  <g transform="translate(1248.000000,285.403334) translate(96.0 0) scale(-1 1) translate(-96.0 0)">
-   <g transform="matrix(1.333333,0.0,0.0,-1.333333,0.0,350.59667)">
-    <path d="m 97.48269,484.45986 c -18.546667,0 -33.578667,14.32267 -33.578667,31.99467 0.0133,2.6 0.35467,5.18267 1.02134,7.69867 -0.25067,-1.49467 -0.38,-3.01067 -0.38534,-4.52667 0,-15.92133 13.328,-28.828 29.770667,-28.828 13.57733,0.0107 25.432,8.912 28.812,21.64133 0.0987,0.176 0.19866,0.35334 0.292,0.536 1.97866,1.85467 3.10933,4.49467 3.10933,7.26534 0,0.25066 -0.016,0.5 -0.036,0.75066 0.45733,2.04134 0.69733,4.13467 0.708,6.23334 0,1.60533 -0.14667,3.20933 -0.41733,4.78666 2.792,-4.75466 4.26666,-10.10933 4.28133,-15.55733 0,-17.66667 -15.036,-31.99467 -33.57733,-31.99467 z" style="display:inline;fill:#cccccc;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1.33333" id="path46344-1-8-8-2-3-0-s12" inkscape:connector-curvature="0" transform="matrix(0.75000002,0,0,-0.75000002,0,504.00001)" />
+  <path d="M 1579.8100,259.5000 L 1579.8100,295.1102 A 8.8898,8.8898 0 0 1 1570.9202,304.0000 L 1309.0998,304.0000 A 8.8898,8.8898 0 0 1 1300.2100,295.1102 L 1300.2100,58.3198 A 8.8898,8.8898 0 0 1 1309.0998,49.4300 L 1486.5000,49.4300" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round" />
+  <path d="M 1494.0000,243.1102 L 1494.0000,58.3198 A 8.8898,8.8898 0 0 1 1502.8898,49.4300 L 1570.9202,49.4300 A 8.8898,8.8898 0 0 1 1579.8100,58.3198 L 1579.8100,243.1102 A 8.8898,8.8898 0 0 1 1570.9202,252.0000 L 1502.8898,252.0000 A 8.8898,8.8898 0 0 1 1494.0000,243.1102 Z" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round" />
+  <g transform="translate(288.000000,396.000000) matrix(1.333333,0.0,0.0,-1.333333,863.667713,239.990894)">
+   <g id="g7285-s173" clip-path="url(#clipPath9741-4)" transform="translate(107.96703,79.180134)" style="display:inline">
+    <g id="g7275-s173" transform="translate(35.376,58.7168)">
+     <path d="m 0,0 c -11.559,-0.587 -20.751,-10.145 -20.751,-21.85 0,-6.213 2.595,-11.818 6.755,-15.801 -2.604,-0.934 -3.856,-2.241 -4.209,-5.207 -0.153,-1.282 0.053,-2.19 0.522,-3.475 -5.048,4.906 -8.19,11.765 -8.19,19.361 0,14.534 11.484,26.38 25.873,26.972 z" style="fill:none;stroke:#ffffff;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:146;stroke-dasharray:none;stroke-opacity:1" id="path7273-s173" inkscape:connector-curvature="0" />
+    </g>
+    <g id="g7279-s173" transform="translate(37.4404,58.7168)">
+     <path d="m 0,0 c 11.56,-0.587 20.751,-10.145 20.751,-21.85 0,-6.213 -2.596,-11.818 -6.756,-15.801 2.605,-0.934 3.857,-2.241 4.21,-5.207 0.153,-1.282 -0.053,-2.19 -0.522,-3.475 5.048,4.906 8.19,11.765 8.19,19.361 C 25.873,-12.438 14.389,-0.592 0,0" style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none" id="path7277-s173" inkscape:connector-curvature="0" />
+    </g>
+    <g id="g7283-s173" transform="translate(37.4404,58.7168)">
+     <path d="M -0.84365625,0 C 11.003495,-0.37163658 20.751,-10.145 20.751,-21.85 c 0,-6.213 -2.596,-11.818 -6.756,-15.801 2.605,-0.934 3.857,-2.241 4.21,-5.207 0.153,-1.282 -0.053,-2.19 -0.522,-3.475 5.048,4.906 8.19,11.765 8.19,19.361 0,14.534 -13.236968,25.9492732 -26.71665625,26.972 z" style="fill:none;stroke:#ffffff;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:146;stroke-dasharray:none;stroke-opacity:1" id="path7281-s173" inkscape:connector-curvature="0" sodipodi:nodetypes="cscccsc" />
+    </g>
    </g>
   </g>
   <text x="1344.00" y="414.00" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">RISE</text>
@@ -558,14 +567,17 @@
   <text x="1440.00" y="408.00" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">IN</text>
   <text x="1419.00" y="462.00" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:11.5px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:end;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">VC IN</text>
   <path d="M 1440.000,461.000 L 1440.000,500.000" style="display:inline;fill:none;stroke:#ffffff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round" />
-  <path d="M 1369.000,480.000 L 1440.000,480.000" style="display:inline;fill:none;stroke:#ffffff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round" />
-  <text x="1404.00" y="540.00" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:11.5px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">RISE</text>
+  <path d="M 1386.000,480.000 L 1440.000,480.000" style="display:inline;fill:none;stroke:#ffffff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round" />
+  <text x="1404.00" y="526.00" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:11.5px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">RISE</text>
+  <text x="1476.00" y="526.00" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:11.5px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">FALL</text>
   <text x="1536.00" y="408.00" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">END</text>
   <text x="1536.00" y="480.00" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:11.5px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">OUTPUTS</text>
   <path d="M 1536.000,485.000 L 1536.000,497.000" style="display:inline;fill:none;stroke:#ffffff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round" />
+  <path d="M 1536.000,460.000 L 1536.000,468.000" style="display:inline;fill:none;stroke:#ffffff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round" />
   <text x="1440.00" y="624.00" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:11.5px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">1V/OCT</text>
   <text x="1536.00" y="624.00" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:11.5px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">TRIG IN</text>
-  <path d="M 1417.0100,634.9300 L 1309.0998,634.9300 A 8.8898,8.8898 0 0 1 1300.2100,626.0402 L 1300.2100,360.8898 A 8.8898,8.8898 0 0 1 1309.0998,352.0000 L 1570.9202,352.0000 A 8.8898,8.8898 0 0 1 1579.8100,360.8898 L 1579.8100,531.1102 A 8.8898,8.8898 0 0 1 1570.9202,540.0000 L 1502.8898,540.0000 A 8.8898,8.8898 0 0 1 1494.0000,531.1102 L 1494.0000,359.5000" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round" />
+  <path d="M 1417.0100,634.9300 L 1309.0998,634.9300 A 8.8898,8.8898 0 0 1 1300.2100,626.0402 L 1300.2100,360.8898 A 8.8898,8.8898 0 0 1 1309.0998,352.0000 L 1486.5000,352.0000" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round" />
+  <path d="M 1494.0000,531.1102 L 1494.0000,360.8898 A 8.8898,8.8898 0 0 1 1502.8898,352.0000 L 1570.9202,352.0000 A 8.8898,8.8898 0 0 1 1579.8100,360.8898 L 1579.8100,531.1102 A 8.8898,8.8898 0 0 1 1570.9202,540.0000 L 1502.8898,540.0000 A 8.8898,8.8898 0 0 1 1494.0000,531.1102 Z" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round" />
   <path d="M 1463.0100,634.9300 L 1570.9202,634.9300 A 8.8898,8.8898 0 0 0 1579.8100,626.0402 L 1579.8100,547.5000" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round" />
   <path d="M 235.7800,329.5000 L 235.7800,626.0402 A 8.8898,8.8898 0 0 1 226.8902,634.9300 L 167.0000,634.9300" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round" />
   <path d="M 121.0000,634.9300 L 61.1098,634.9300 A 8.8898,8.8898 0 0 1 52.2200,626.0402 L 52.2200,329.5000" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round" />
@@ -575,12 +587,22 @@
   <path d="M 505.0000,634.9300 L 445.1098,634.9300 A 8.8898,8.8898 0 0 1 436.2200,626.0402 L 436.2200,211.5000" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round" />
   <path d="M 811.7800,211.5000 L 811.7800,626.0402 A 8.8898,8.8898 0 0 1 802.8902,634.9300 L 743.0000,634.9300" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round" />
   <path d="M 697.0000,634.9300 L 637.1098,634.9300 A 8.8898,8.8898 0 0 1 628.2200,626.0402 L 628.2200,211.5000" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round" />
-  <path d="M 1003.7800,211.5000 L 1003.7800,626.0402 A 8.8898,8.8898 0 0 1 994.8902,634.9300 L 935.0000,634.9300" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round" />
+  <path d="M 1003.7800,283.5000 L 1003.7800,626.0402 A 8.8898,8.8898 0 0 1 994.8902,634.9300 L 935.0000,634.9300" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round" />
   <path d="M 889.0000,634.9300 L 829.1098,634.9300 A 8.8898,8.8898 0 0 1 820.2200,626.0402 L 820.2200,283.5000" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round" />
   <path d="M 1104.0000,56.9300 L 1104.0000,255.1102 A 8.8898,8.8898 0 0 1 1095.1102,264.0000 L 1021.1098,264.0000 A 8.8898,8.8898 0 0 1 1012.2200,255.1102 L 1012.2200,58.3198 A 8.8898,8.8898 0 0 1 1021.1098,49.4300 L 1186.8902,49.4300 A 8.8898,8.8898 0 0 1 1195.7800,58.3198 L 1195.7800,626.0402 A 8.8898,8.8898 0 0 1 1186.8902,634.9300 L 1127.0000,634.9300" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round" />
   <path d="M 1081.0000,634.9300 L 1021.1098,634.9300 A 8.8898,8.8898 0 0 1 1012.2200,626.0402 L 1012.2200,271.5000" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round" />
   <path d="M 1291.7900,349.5000 L 1291.7900,626.0402 A 8.8898,8.8898 0 0 1 1282.9002,634.9300 L 1271.0000,634.9300" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round" />
   <path d="M 1225.0000,634.9300 L 1213.0998,634.9300 A 8.8898,8.8898 0 0 1 1204.2100,626.0402 L 1204.2100,349.5000" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round" />
+  <path d="M 79.0000,112.0000 L 61.1098,112.0000 A 8.8898,8.8898 0 0 1 52.2200,103.1102 L 52.2200,58.3198 A 8.8898,8.8898 0 0 1 61.1098,49.4300 L 226.8902,49.4300 A 8.8898,8.8898 0 0 1 235.7800,58.3198 L 235.7800,103.1102 A 8.8898,8.8898 0 0 1 226.8902,112.0000 L 209.0000,112.0000" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round" />
+  <path d="M 74.0000,322.0000 L 61.1098,322.0000 A 8.8898,8.8898 0 0 1 52.2200,313.1102 L 52.2200,119.5000" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round" />
+  <path d="M 211.0000,322.0000 L 226.8902,322.0000 A 8.8898,8.8898 0 0 0 235.7800,313.1102 L 235.7800,119.5000" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round" />
+  <path d="M 131.000,162.000 L 144.000,162.000 L 144.000,150.000 L 157.000,150.000" style="display:inline;fill:none;stroke:#ffffff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round" />
+  <text x="378.00" y="527.00" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">FINE</text>
+  <text x="378.00" y="541.00" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">TUNE</text>
+  <text x="570.00" y="527.00" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">FINE</text>
+  <text x="570.00" y="541.00" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.0px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">TUNE</text>
+  <path d="M 1152.000,466.000 L 1152.000,471.000" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round" />
+  <path d="M 1152.000,490.000 L 1152.000,497.000" style="display:inline;fill:none;stroke:#ffffff;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round" />
  </g>
  <g id="layer-XXX" inkscape:groupmode="layer" inkscape:label="XXX">
   <g transform="matrix(1,0,0,1,-0.0,2e-06)">
@@ -3962,9 +3984,7 @@
   </g>
  </g>
  <g id="mod-HILO-VCFQ" inkscape:groupmode="layer" inkscape:label="Mod VCF Q input HI/LO switch">
-  <g id="mod-HILO-VCFQ-lw" inkscape:groupmode="layer" inkscape:label="Linework">
-   <path d="M 720.000,283.000 L 720.000,256.000 L 746.000,242.000" style="display:inline;fill:none;stroke:#ffffff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round" />
-  </g>
+  <g id="mod-HILO-VCFQ-lw" inkscape:groupmode="layer" inkscape:label="Linework" />
   <g id="mod-HILO-VCFQ-x" inkscape:groupmode="layer" inkscape:label="XXX">
    <g transform="translate(696.000000,288.000000)">
     <g transform="matrix(1,0,0,1,-0.0,2e-06)">
@@ -4038,7 +4058,7 @@
  <g id="mod-2VO-VBF" inkscape:groupmode="layer" inkscape:label="Mod VBF second 1V/OCT input">
   <g id="mod-2VO-VBF-lw" inkscape:groupmode="layer" inkscape:label="Linework" />
   <g id="mod-2VO-VBF-x" inkscape:groupmode="layer" inkscape:label="XXX">
-   <g transform="translate(888.000000,276.000000)">
+   <g transform="translate(888.000000,288.000000)">
     <g transform="matrix(1,0,0,1,-0.0,2e-06)">
      <g id="g7498-s1" transform="matrix(1.3333333,0,0,-1.3333333,-359.99999,324.00009)" inkscape:transform-center-x="95.404231" inkscape:transform-center-y="52.038672">
       <g transform="matrix(1,0,0,0.997611,0,504)" id="g7488-s1">
@@ -4056,7 +4076,7 @@
    </g>
   </g>
   <g id="mod-2VO-VBF-part" inkscape:groupmode="layer" inkscape:label="Jacks/Knobs">
-   <g transform="translate(816.000000,198.570000)">
+   <g transform="translate(816.000000,210.570000)">
     <g transform="matrix(1,0,0,1,2e-06,5.246801)">
      <g style="display:inline;stroke-width:0.771779" transform="matrix(1.2957071,0,0,1.2957071,-137.22728,-242.33499)" id="g46558-0-6-5-3-8-8-s6">
       <g style="stroke-width:0.771779" id="g46552-9-9-6-7-1-4-s6">
@@ -4073,7 +4093,7 @@
  <g id="mod-CYC-DUSG" inkscape:groupmode="layer" inkscape:label="Mod DUSG cycle switches">
   <g id="mod-CYC-DUSG-lw" inkscape:groupmode="layer" inkscape:label="Linework" />
   <g id="mod-CYC-DUSG-x" inkscape:groupmode="layer" inkscape:label="XXX">
-   <g transform="translate(1464.000000,84.000000)">
+   <g transform="translate(1464.000000,72.000000)">
     <g transform="matrix(1,0,0,1,-0.0,2e-06)">
      <g id="g7498-s1" transform="matrix(1.3333333,0,0,-1.3333333,-359.99999,324.00009)" inkscape:transform-center-x="95.404231" inkscape:transform-center-y="52.038672">
       <g transform="matrix(1,0,0,0.997611,0,504)" id="g7488-s1">
@@ -4089,7 +4109,7 @@
      </g>
     </g>
    </g>
-   <g transform="translate(1464.000000,372.000000)">
+   <g transform="translate(1464.000000,360.000000)">
     <g transform="matrix(1,0,0,1,-0.0,2e-06)">
      <g id="g7498-s1" transform="matrix(1.3333333,0,0,-1.3333333,-359.99999,324.00009)" inkscape:transform-center-x="95.404231" inkscape:transform-center-y="52.038672">
       <g transform="matrix(1,0,0,0.997611,0,504)" id="g7488-s1">
@@ -4107,7 +4127,7 @@
    </g>
   </g>
   <g id="mod-CYC-DUSG-part" inkscape:groupmode="layer" inkscape:label="Jacks/Knobs">
-   <g transform="translate(768.000000,-330.000000)">
+   <g transform="translate(768.000000,-342.000000)">
     <g transform="matrix(1,0,0,1,144.29348,125.81681)">
      <g style="display:inline" transform="translate(179.70652,-59.81681)" id="g46124-8-9-5-0-8-0-s132">
       <g id="g46114-6-2-8-7-6-0-s132">
@@ -4121,7 +4141,7 @@
      </g>
     </g>
    </g>
-   <g transform="translate(768.000000,-42.000000)">
+   <g transform="translate(768.000000,-54.000000)">
     <g transform="matrix(1,0,0,1,144.29348,125.81681)">
      <g style="display:inline" transform="translate(179.70652,-59.81681)" id="g46124-8-9-5-0-8-0-s132">
       <g id="g46114-6-2-8-7-6-0-s132">
@@ -4203,7 +4223,7 @@
  <g id="mod-FB-DUSG" inkscape:groupmode="layer" inkscape:label="Mod DUSG feedback pots">
   <g id="mod-FB-DUSG-lw" inkscape:groupmode="layer" inkscape:label="Linework" />
   <g id="mod-FB-DUSG-x" inkscape:groupmode="layer" inkscape:label="XXX">
-   <g transform="translate(1464.000000,248.000000)">
+   <g transform="translate(1464.000000,252.000000)">
     <g transform="matrix(1,0,0,1,-0.0,2e-06)">
      <g id="g7498-s1" transform="matrix(1.3333333,0,0,-1.3333333,-359.99999,324.00009)" inkscape:transform-center-x="95.404231" inkscape:transform-center-y="52.038672">
       <g transform="matrix(1,0,0,0.997611,0,504)" id="g7488-s1">
@@ -4219,7 +4239,7 @@
      </g>
     </g>
    </g>
-   <g transform="translate(1464.000000,536.000000)">
+   <g transform="translate(1464.000000,540.000000)">
     <g transform="matrix(1,0,0,1,-0.0,2e-06)">
      <g id="g7498-s1" transform="matrix(1.3333333,0,0,-1.3333333,-359.99999,324.00009)" inkscape:transform-center-x="95.404231" inkscape:transform-center-y="52.038672">
       <g transform="matrix(1,0,0,0.997611,0,504)" id="g7488-s1">
@@ -4237,7 +4257,8 @@
    </g>
   </g>
   <g id="mod-FB-DUSG-part" inkscape:groupmode="layer" inkscape:label="Jacks/Knobs">
-   <g transform="translate(1392.000000,65.403334)">
+   <circle cx="1488" cy="264" r="21" style="fill:#000000" />
+   <g transform="translate(1392.000000,69.403334)">
     <g transform="matrix(1,0,0,1,0.0,-321.40333)">
      <switch id="switch46612-7-6-2-2-6-30-s13" transform="matrix(1.304124,0,0,1.3024402,68.638173,488.71778)" style="display:inline;stroke-width:0.767293">
       <g id="g46610-1-8-0-1-0-8-s13" adobe:extraneous="self" style="stroke-width:0.767293">
@@ -4249,7 +4270,8 @@
      </switch>
     </g>
    </g>
-   <g transform="translate(1392.000000,353.403334)">
+   <circle cx="1488" cy="552" r="21" style="fill:#000000" />
+   <g transform="translate(1392.000000,357.403334)">
     <g transform="matrix(1,0,0,1,0.0,-321.40333)">
      <switch id="switch46612-7-6-2-2-6-30-s13" transform="matrix(1.304124,0,0,1.3024402,68.638173,488.71778)" style="display:inline;stroke-width:0.767293">
       <g id="g46610-1-8-0-1-0-8-s13" adobe:extraneous="self" style="stroke-width:0.767293">
