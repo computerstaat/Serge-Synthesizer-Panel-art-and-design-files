@@ -396,6 +396,14 @@
      "width": 2
     },
     {
+     "label": "STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG)",
+     "dir": "Modern",
+     "sub": "Module",
+     "file": "Dual_Phaser_CalArts",
+     "width": 2,
+     "hw": "lw_calarts_dual_phaser"
+    },
+    {
      "label": "Paperface",
      "dir": "Paperface",
      "sub": "Module",
@@ -607,6 +615,14 @@
      "width": 2
     },
     {
+     "label": "STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG)",
+     "dir": "Modern",
+     "sub": "Module",
+     "file": "Wave_Multipliers_CalArts",
+     "width": 2,
+     "hw": "lw_calarts_wave_multipliers"
+    },
+    {
      "label": "CGS (Catgirl)",
      "dir": "CGS",
      "sub": "",
@@ -793,6 +809,14 @@
      "file": "Dual_Universal_Slope_Generator",
      "hw": "lw_dusg",
      "width": 3
+    },
+    {
+     "label": "STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG)",
+     "dir": "Modern",
+     "sub": "Module",
+     "file": "Dual_Universal_Slope_Generator_CalArts",
+     "width": 3,
+     "hw": "lw_calarts_dual_universal_slope_generator"
     },
     {
      "label": "The Human Comparator (3\")",
@@ -1197,6 +1221,14 @@
      "width": 2
     },
     {
+     "label": "STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG)",
+     "dir": "Modern",
+     "sub": "Module",
+     "file": "Triple_Comparator_CalArts",
+     "width": 2,
+     "hw": "lw_calarts_triple_comparator"
+    },
+    {
      "label": "Paperface (1973), Triple Comparator title",
      "dir": "Paperface",
      "sub": "Module",
@@ -1319,6 +1351,14 @@
      "file": "Triple_Waveshaper_Delta",
      "width": 2,
      "hw": "lw_tripledelta"
+    },
+    {
+     "label": "STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG)",
+     "dir": "Modern",
+     "sub": "Module",
+     "file": "Triple_Waveshaper_CalArts",
+     "width": 2,
+     "hw": "lw_calarts_triple_waveshaper"
     }
    ],
    "builds": [
@@ -1482,6 +1522,14 @@
      "file": "Ring_Modulator",
      "hw": "lw_ring",
      "width": 1
+    },
+    {
+     "label": "STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG)",
+     "dir": "Modern",
+     "sub": "Module",
+     "file": "Ring_Modulator_CalArts",
+     "width": 1,
+     "hw": "lw_calarts_ring_modulator"
     }
    ],
    "builds": [
@@ -2081,12 +2129,12 @@
      "hw": "lw_smoothsts3"
     },
     {
-     "label": "STS / modern, Smooth & Stepped Function Generators as on the CalArts Black Serge (cycle toggle, coupler LED)",
+     "label": "STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG)",
      "dir": "Modern",
      "sub": "Module",
      "file": "Smooth_Stepped_Function_Generators_CalArts",
      "width": 3,
-     "hw": "lw_smoothsts3_calarts"
+     "hw": "lw_calarts_smooth_stepped_function_generators"
     },
     {
      "label": "CGS (Catgirl)",
@@ -2627,6 +2675,14 @@
      "hw": "lw_asr"
     },
     {
+     "label": "STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG)",
+     "dir": "Modern",
+     "sub": "Module",
+     "file": "Dual_Analog_Shift_Register_CalArts",
+     "width": 2,
+     "hw": "lw_calarts_dual_analog_shift_register"
+    },
+    {
      "label": "The Human Comparator",
      "dir": "CGS",
      "sub": "",
@@ -2744,6 +2800,14 @@
      "file": "Triple_Bi-Directional_Router_Inverters",
      "width": 2,
      "hw": "lw_routerinv"
+    },
+    {
+     "label": "STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG)",
+     "dir": "Modern",
+     "sub": "Module",
+     "file": "Triple_Bi-Directional_Router_CalArts",
+     "width": 2,
+     "hw": "lw_calarts_triple_bi_directional_router"
     }
    ],
    "builds": [
@@ -2884,6 +2948,14 @@
      "file": "Noise_Source",
      "hw": "lw_noise",
      "width": 2
+    },
+    {
+     "label": "STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG)",
+     "dir": "Modern",
+     "sub": "Module",
+     "file": "Noise_Source_CalArts",
+     "width": 2,
+     "hw": "lw_calarts_noise_source"
     }
    ],
    "builds": [
@@ -2997,6 +3069,14 @@
      "file": "Dual_Processor",
      "hw": "lw_dualproc",
      "width": 2
+    },
+    {
+     "label": "STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG)",
+     "dir": "Modern",
+     "sub": "Module",
+     "file": "Dual_Processor_CalArts",
+     "width": 2,
+     "hw": "lw_calarts_dual_processor"
     },
     {
      "label": "The Human Comparator",
@@ -3739,6 +3819,14 @@
      "hw": "lw_lefq"
     },
     {
+     "label": "STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG)",
+     "dir": "Modern",
+     "sub": "Module",
+     "file": "Variable_Q_VCF_CalArts",
+     "width": 2,
+     "hw": "lw_calarts_variable_q_vcf"
+    },
+    {
      "label": "CGS (Catgirl)",
      "dir": "CGS",
      "sub": "",
@@ -3888,6 +3976,14 @@
      "sub": "Module",
      "file": "Resonant_Equalizer",
      "width": 2
+    },
+    {
+     "label": "STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG)",
+     "dir": "Modern",
+     "sub": "Module",
+     "file": "Resonant_Equalizer_CalArts",
+     "width": 2,
+     "hw": "lw_calarts_resonant_equalizer"
     }
    ],
    "builds": [
@@ -4417,6 +4513,14 @@
      "width": 2
     },
     {
+     "label": "STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG)",
+     "dir": "Modern",
+     "sub": "Module",
+     "file": "Dual_Transient_Generator_CalArts",
+     "width": 2,
+     "hw": "lw_calarts_dual_transient_generator"
+    },
+    {
      "label": "CGS (Catgirl)",
      "dir": "CGS",
      "sub": "",
@@ -4536,6 +4640,14 @@
      "width": 1
     },
     {
+     "label": "STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG)",
+     "dir": "Modern",
+     "sub": "Module",
+     "file": "Dual_VCA_CalArts",
+     "width": 1,
+     "hw": "lw_calarts_dual_vca"
+    },
+    {
      "label": "CGS (Catgirl)",
      "dir": "CGS",
      "sub": "",
@@ -4649,6 +4761,14 @@
      "sub": "Module",
      "file": "Variable_Slope_VCF_LE",
      "width": 2
+    },
+    {
+     "label": "STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG)",
+     "dir": "Modern",
+     "sub": "Module",
+     "file": "Variable_Slope_VCF_CalArts",
+     "width": 2,
+     "hw": "lw_calarts_variable_slope_vcf"
     }
    ],
    "builds": [
@@ -4769,6 +4889,14 @@
      "file": "Mixer",
      "width": 1,
      "hw": "lw_mixer"
+    },
+    {
+     "label": "STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG)",
+     "dir": "Modern",
+     "sub": "Module",
+     "file": "Audio_Mixer_CalArts",
+     "width": 2,
+     "hw": "lw_calarts_audio_mixer"
     }
    ],
    "builds": [
@@ -5158,6 +5286,14 @@
      "file": "Active_Process",
      "width": 1,
      "hw": "lw_activeprocess"
+    },
+    {
+     "label": "STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG)",
+     "dir": "Modern",
+     "sub": "Module",
+     "file": "Active_Processor_CalArts",
+     "width": 1,
+     "hw": "lw_calarts_active_processor"
     }
    ],
    "builds": [
@@ -5358,6 +5494,14 @@
      "file": "Variable_Bandwidth_VCF_LE",
      "width": 2,
      "hw": "lw_lefbw"
+    },
+    {
+     "label": "STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG)",
+     "dir": "Modern",
+     "sub": "Module",
+     "file": "Variable_Bandwidth_VCF_CalArts",
+     "width": 2,
+     "hw": "lw_calarts_variable_bandwidth_vcf"
     }
    ],
    "builds": [
@@ -5578,6 +5722,14 @@
      "file": "Dual_Random_Voltage_Generator",
      "width": 2,
      "hw": "lw_rvg2"
+    },
+    {
+     "label": "STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG)",
+     "dir": "Modern",
+     "sub": "Module",
+     "file": "Dual_Random_Voltage_Generator_CalArts",
+     "width": 2,
+     "hw": "lw_calarts_dual_random_voltage_generator"
     },
     {
      "label": "Paperface (1973)",

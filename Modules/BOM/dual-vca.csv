@@ -1,4 +1,8 @@
 Build option,Section,Type,Value / part,Qty,Notes,Mouser part no.,Mouser link,Unit price
+All builds,"Front panel (STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG))",Panel hardware,"Banana jack, black",4,4 mm,,,
+All builds,"Front panel (STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG))",Panel hardware,"Banana jack, blue",2,4 mm,,,
+All builds,"Front panel (STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG))",Panel hardware,Potentiometer + knob,2,value from the board BOM,,,
+All builds,"Front panel (STS / modern, as on the CalArts Black Serge panels (optional mods on hidden layers in the SVG))",Panel hardware,Knob,2,one per pot,,,
 Low-Gain LGE214 Dual VCA (2VCA),Low-Gain LGE214 (Main & I/O Boards),Capacitor,100n,6,"C1,C2,C3,C5,C6,C7; MLCC 50V SMT 0805/1206; Main board: LGE214; from Low-Gain's BOM: https://drive.google.com/file/d/12GdzExqjwYCAaojjRU7dDruFrRLCpvkX/view",,,
 Low-Gain LGE214 Dual VCA (2VCA),Low-Gain LGE214 (Main & I/O Boards),Capacitor,10uF@50V,2,"C4,C8; Electrolytic Cap 2mm LS; Main board: LGE214; from Low-Gain's BOM: https://drive.google.com/file/d/12GdzExqjwYCAaojjRU7dDruFrRLCpvkX/view",,,
 Low-Gain LGE214 Dual VCA (2VCA),Low-Gain LGE214 (Main & I/O Boards),Capacitor,1uF@35V TANT,2,"C9,C10; Electrolytic Cap 2mm LS; Main board: LGE214; from Low-Gain's BOM: https://drive.google.com/file/d/12GdzExqjwYCAaojjRU7dDruFrRLCpvkX/view",,,

@@ -23,7 +23,7 @@ upload files. Plus panel artwork from 1973 paperface to STS and CGS, with drill 
 <table><tr>
 <td align="center" valign="top" width="25%"><a href="Paperface/README.md"><img src="thumbs/Paperface/Images/Module/Analog_Shift_Register.jpg" height="140"></a><br><b><a href="Paperface/README.md">Paperface</a></b><br><sub>42 panels</sub></td>
 <td align="center" valign="top" width="25%"><a href="SMMS/Paper/README.md"><img src="thumbs/SMMS/Paper/Images/Module/Dual_Processor.jpg" height="140"></a><br><b><a href="SMMS/Paper/README.md">SMMS paper</a></b><br><sub>6 panels</sub></td>
-<td align="center" valign="top" width="25%"><a href="Modern/README.md"><img src="thumbs/Modern/Images/Module/4_Stage_Sequencing_Programmer.jpg" height="140"></a><br><b><a href="Modern/README.md">SMMS metal overlay and STS</a></b><br><sub>168 panels</sub></td>
+<td align="center" valign="top" width="25%"><a href="Modern/README.md"><img src="thumbs/Modern/Images/Module/4_Stage_Sequencing_Programmer.jpg" height="140"></a><br><b><a href="Modern/README.md">SMMS metal overlay and STS</a></b><br><sub>190 panels</sub></td>
 <td align="center" valign="top" width="25%"><a href="CGS/README.md"><img src="thumbs/CGS/Images/8_Stage_Programmer_Sequencer.jpg" height="140"></a><br><b><a href="CGS/README.md">CGS (Catgirl Synth)</a></b><br><sub>74 panels</sub></td>
 </tr></table>
 
@@ -79,6 +79,8 @@ Each SVG has three layers:
 - **Linework**: the print: outlines, lines and labels.
 - **Jacks/Knobs**: pictures of the parts, for previewing only.
 - **XXX**: drill marks.
+
+The Cal Arts panels also have a **Mod** layer for each modification fitted on the Cal Arts system (octave switches, cycle switches, extra pots and jacks). Show the Mod layers you build and hide the rest; a stock part that a mod replaces sits in a hidden group that the Mod layer stands in for. Their drill templates mark mod holes in red and the stock holes a mod replaces as dashed.
 
 ## Panel specs
 
