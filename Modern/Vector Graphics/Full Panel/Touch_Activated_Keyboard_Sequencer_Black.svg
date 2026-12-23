@@ -28,7 +28,7 @@
   <text x="672.0" y="126" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.31px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">KV</text>
   <text x="768.0" y="126" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.31px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">KP</text>
   <text x="864.0" y="126" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.31px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">PRESSURE</text>
-  <text x="1176.000" y="125.858" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.31px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">RESET</text>
+  <text x="1152.000" y="125.858" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.31px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">RESET</text>
   <text x="1056.000" y="125.858" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.31px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">RANDOM SELECT</text>
   <text x="960.000" y="125.858" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.31px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">KEYBOARD</text>
   <text x="1512.000" y="125.858" style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.31px;font-family:Futura;-inkscape-font-specification:'Futura Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.33174;font-style:oblique">CLOCK</text>
@@ -2124,20 +2124,6 @@
     </g>
    </g>
   </g>
-  <g transform="translate(144.0000,0) matrix(1,0,0,1,864.04042,-64.183198)">
-   <g style="display:inline" id="g46362-5-5-s23-reset2" transform="matrix(1.3333333,0,0,-1.3333333,-192.04041,468.18329)" inkscape:transform-center-x="95.404231" inkscape:transform-center-y="52.038672">
-    <g transform="matrix(1,0,0,0.997611,0,504)" id="g46352-9-9-s23-reset2">
-     <path inkscape:connector-curvature="0" id="path46350-9-1-s23-reset2" style="fill:none;stroke:#ffffff;stroke-width:1.80215;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8.82469;stroke-dasharray:none;stroke-opacity:1" d="m 282.828,-265.474 10.344,-10.345"/>
-    </g>
-    <g id="g46360-2-3-s23-reset2">
-     <g id="g46358-5-2-s23-reset2">
-      <g transform="matrix(1,0,0,0.997611,0,504)" id="g46356-6-0-s23-reset2">
-       <path inkscape:connector-curvature="0" id="path46354-1-9-s23-reset2" style="fill:none;stroke:#ffffff;stroke-width:1.80215;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8.82469;stroke-dasharray:none;stroke-opacity:1" d="m 293.172,-265.474 -10.344,-10.345"/>
-      </g>
-     </g>
-    </g>
-   </g>
-  </g>
   <g transform="translate(-96.0000,0) matrix(1,0,0,1,960.04042,-64.183198)">
    <g style="display:inline" id="g46362-5-5-s23-randsel" transform="matrix(1.3333333,0,0,-1.3333333,-192.04041,468.18329)" inkscape:transform-center-x="95.404231" inkscape:transform-center-y="52.038672">
     <g transform="matrix(1,0,0,0.997611,0,504)" id="g46352-9-9-s23-randsel">
@@ -3272,25 +3258,7 @@
     </g>
    </switch>
   </g>
- <g transform="translate(144.0000,0) matrix(1,0,0,1,864.04043,-136.1832)">
-   <g id="g27-s24-reset2" transform="translate(36)" style="display:inline">
-    <g inkscape:transform-center-y="52.038672" inkscape:transform-center-x="95.404231" transform="matrix(1.3333333,0,0,-1.3333333,-228.38142,540.18329)" id="g46390-8-3-s24-reset2" style="display:inline">
-     <g id="g46380-7-2-s24-reset2" transform="matrix(1,0,0,0.997611,0,504)">
-      <path d="m 282.828,-265.474 10.344,-10.345" style="fill:none;stroke:#1d1d1b;stroke-width:1.80215;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8.82469;stroke-dasharray:none;stroke-opacity:1" id="path46378-8-0-s24-reset2" inkscape:connector-curvature="0"/>
-     </g>
-     <g id="g46388-4-5-s24-reset2">
-      <g id="g46386-1-8-s24-reset2">
-       <g id="g46384-4-2-s24-reset2" transform="matrix(1,0,0,0.997611,0,504)">
-        <path d="m 293.172,-265.474 -10.344,-10.345" style="fill:none;stroke:#1d1d1b;stroke-width:1.80215;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:8.82469;stroke-dasharray:none;stroke-opacity:1" id="path46382-1-9-s24-reset2" inkscape:connector-curvature="0"/>
-       </g>
-      </g>
-     </g>
-    </g>
-    <path id="path46550-8-0-s24-reset2" style="fill:#ff0000;stroke:#000000;stroke-width:1;stroke-opacity:1" d="m 176.48357,228.1832 a 20.524,20.524 0 0 1 -20.524,20.524 20.524,20.524 0 0 1 -20.524,-20.524 20.524,20.524 0 0 1 20.524,-20.524 20.524,20.524 0 0 1 20.524,20.524" inkscape:connector-curvature="0"/>
-    <path id="path46554-4-0-s24-reset2" style="fill:#000000;stroke:#9a0000;stroke-width:3.88712;stroke-opacity:1" d="m 165.28866,228.1832 a 9.3290909,9.3290909 0 0 1 -9.32909,9.32909 9.3290909,9.3290909 0 0 1 -9.32909,-9.32909 9.3290909,9.3290909 0 0 1 9.32909,-9.32909 9.3290909,9.3290909 0 0 1 9.32909,9.32909" inkscape:connector-curvature="0"/>
-   </g>
-  </g>
-  <g transform="translate(-96.0000,0) matrix(1,0,0,1,960.04043,-136.1832)">
+ <g transform="translate(-96.0000,0) matrix(1,0,0,1,960.04043,-136.1832)">
    <g id="g27-s24-randsel" transform="translate(36)" style="display:inline">
     <g inkscape:transform-center-y="52.038672" inkscape:transform-center-x="95.404231" transform="matrix(1.3333333,0,0,-1.3333333,-228.38142,540.18329)" id="g46390-8-3-s24-randsel" style="display:inline">
      <g id="g46380-7-2-s24-randsel" transform="matrix(1,0,0,0.997611,0,504)">
