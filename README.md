@@ -23,7 +23,7 @@ upload files. Plus panel artwork from 1973 paperface to STS and CGS, with drill 
 <table><tr>
 <td align="center" valign="top" width="25%"><a href="Paperface/README.md"><img src="thumbs/Paperface/Images/Module/Analog_Shift_Register.jpg" height="140"></a><br><b><a href="Paperface/README.md">Paperface</a></b><br><sub>42 panels</sub></td>
 <td align="center" valign="top" width="25%"><a href="SMMS/Paper/README.md"><img src="thumbs/SMMS/Paper/Images/Module/Dual_Processor.jpg" height="140"></a><br><b><a href="SMMS/Paper/README.md">SMMS paper</a></b><br><sub>6 panels</sub></td>
-<td align="center" valign="top" width="25%"><a href="Modern/README.md"><img src="thumbs/Modern/Images/Module/4_Stage_Sequencing_Programmer.jpg" height="140"></a><br><b><a href="Modern/README.md">SMMS metal overlay and STS</a></b><br><sub>194 panels</sub></td>
+<td align="center" valign="top" width="25%"><a href="Modern/README.md"><img src="thumbs/Modern/Images/Module/4_Stage_Sequencing_Programmer.jpg" height="140"></a><br><b><a href="Modern/README.md">SMMS metal overlay and STS</a></b><br><sub>195 panels</sub></td>
 <td align="center" valign="top" width="25%"><a href="CGS/README.md"><img src="thumbs/CGS/Images/8_Stage_Programmer_Sequencer.jpg" height="140"></a><br><b><a href="CGS/README.md">CGS (Catgirl Synth)</a></b><br><sub>74 panels</sub></td>
 </tr></table>
 
@@ -38,7 +38,8 @@ upload files. Plus panel artwork from 1973 paperface to STS and CGS, with drill 
 | Single modules | `Module` | 4U, 175 mm high, 1"–9" wide less 1/16" (1/32" off each side so neighbours don't crowd; Loudest Warning format) | 95 |
 | M-Class | `M-Class` | 7 7/8" × 7" (1/16" off each side of 8") | 28 |
 | Full panels | `Full Panel` | 17" × 7" | 26 |
-| Quarter panels | `Quarter Panel` | 4.25" × 7" | 10 |
+| Half panels | `Half Panel` | 8.5" × 7" | 1 |
+| Quarter panels | `Quarter Panel` | 4.25" × 7" | 12 |
 
 ## Website
 
@@ -110,7 +111,7 @@ Single modules follow the Loudest Warning 4U spec:
 - 3.2 mm mounting holes, 3 mm from the top and bottom edges, NMW − 1" apart and centred.
 
 Quarter panels are 107.95 × 177.8 mm, with 3.2 mm mounting holes 6.35 mm from the sides and 3.175 mm from the top
-and bottom.
+and bottom. Half panels are 215.9 × 177.8 mm with the same mounting holes.
 
 ### Before you order
 

@@ -33,7 +33,7 @@ ERAS = [  # slug, title, folder, blurb
     ("cgs", "CGS (Catgirl Synth)", "CGS",
      "Ken Stone's Catgirl Synth designs and the user's Catgirl and Human Comparator panel artwork, drawn in the Serge style."),
 ]
-CAT_ORDER = ["Module", "Full Panel", "M-Class", "Quarter Panel", ""]
+CAT_ORDER = ["Module", "Full Panel", "M-Class", "Half Panel", "Quarter Panel", ""]
 
 CSS = """
 :root{--ink:#1d1d1b;--muted:#6b6b66;--line:#e2ded5;--bg:#f6f4ee;--card:#fff;--accent:#b3261e}
@@ -173,7 +173,7 @@ def era_page(slug, title, folder, blurb, links):
                     quote(c or "panels"), e(c or "Panel art"), len(P[c])) for c in cats)))
     lab = {"png": "PNG", "svg": "SVG", "drill": "Drill", "fpe": "FPD"}
     for c in cats:
-        wide = c in ("Full Panel", "M-Class", "Quarter Panel")
+        wide = c in ("Full Panel", "M-Class", "Half Panel", "Quarter Panel")
         body.append('<section id="%s" class="%s"><h2>%s</h2><div class="grid">' % (e(c or "panels"), "wide" if wide else "", e(c or "Panel art")))
         for name, f in P[c]:
             t = thumb(f["png"])
@@ -284,7 +284,7 @@ def gallery_md(folder, links, cols=5):
            "**Build** the module's build page. The same gallery is on the [website](%spanels.html)." % SITE, ""]
     for c in sorted(P, key=lambda c: CAT_ORDER.index(c) if c in CAT_ORDER else 9):
         items = P[c]
-        n = 3 if c in ("Full Panel", "M-Class", "Quarter Panel", "Full Panel/Custom") else cols
+        n = 3 if c in ("Full Panel", "M-Class", "Half Panel", "Quarter Panel", "Full Panel/Custom") else cols
         out += ["### %s (%d)" % (c or "Panels", len(items)), "", "<table>"]
         for i in range(0, len(items), n):
             out.append("<tr>")

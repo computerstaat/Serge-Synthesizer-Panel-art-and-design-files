@@ -284,6 +284,14 @@ Click a picture for the full-size PNG. **SVG** is the artwork, **Drill** the 1:1
 </tr>
 </table>
 
+### Half Panel (1)
+
+<table>
+<tr>
+<td align="center" valign="bottom"><a href="Images/Half%20Panel/Living_VCOs.png"><img src="../thumbs/Modern/Images/Half%20Panel/Living_VCOs.jpg" width="260"></a><br><sub><b>Living VCOs</b><br><a href="Vector%20Graphics/Half%20Panel/Living_VCOs.svg">SVG</a> · <a href="Drill%20Templates/Half%20Panel/Living_VCOs.pdf">Drill</a></sub></td>
+</tr>
+</table>
+
 ### Quarter Panel (12)
 
 <table>
