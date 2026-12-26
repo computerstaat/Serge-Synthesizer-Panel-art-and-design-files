@@ -284,20 +284,21 @@ Click a picture for the full-size PNG. **SVG** is the artwork, **Drill** the 1:1
 </tr>
 </table>
 
-### Quarter Panel (8)
+### Quarter Panel (9)
 
 <table>
 <tr>
 <td align="center" valign="bottom"><a href="Images/Quarter%20Panel/Dual_Quad_VCA.png"><img src="../thumbs/Modern/Images/Quarter%20Panel/Dual_Quad_VCA.jpg" height="200"></a><br><sub><b>Dual Quad VCA</b><br><a href="Vector%20Graphics/Quarter%20Panel/Dual_Quad_VCA.svg">SVG</a> · <a href="Drill%20Templates/Quarter%20Panel/Dual_Quad_VCA.pdf">Drill</a></sub></td>
 <td align="center" valign="bottom"><a href="Images/Quarter%20Panel/Dual_Wogglebug.png"><img src="../thumbs/Modern/Images/Quarter%20Panel/Dual_Wogglebug.jpg" height="200"></a><br><sub><b>Dual Wogglebug</b><br><a href="Vector%20Graphics/Quarter%20Panel/Dual_Wogglebug.svg">SVG</a> · <a href="Drill%20Templates/Quarter%20Panel/Dual_Wogglebug.pdf">Drill</a></sub></td>
-<td align="center" valign="bottom"><a href="Images/Quarter%20Panel/Noise_Source_Time_Machine.png"><img src="../thumbs/Modern/Images/Quarter%20Panel/Noise_Source_Time_Machine.jpg" height="200"></a><br><sub><b>Noise Source Time Machine</b><br><a href="Vector%20Graphics/Quarter%20Panel/Noise_Source_Time_Machine.svg">SVG</a> · <a href="Drill%20Templates/Quarter%20Panel/Noise_Source_Time_Machine.pdf">Drill</a></sub></td>
+<td align="center" valign="bottom"><a href="Images/Quarter%20Panel/Interpolating_Scanner_Chorus_Vibrato.png"><img src="../thumbs/Modern/Images/Quarter%20Panel/Interpolating_Scanner_Chorus_Vibrato.jpg" height="200"></a><br><sub><b>Interpolating Scanner Chorus Vibrato</b><br><a href="Vector%20Graphics/Quarter%20Panel/Interpolating_Scanner_Chorus_Vibrato.svg">SVG</a> · <a href="Drill%20Templates/Quarter%20Panel/Interpolating_Scanner_Chorus_Vibrato.pdf">Drill</a></sub></td>
 </tr>
 <tr>
+<td align="center" valign="bottom"><a href="Images/Quarter%20Panel/Noise_Source_Time_Machine.png"><img src="../thumbs/Modern/Images/Quarter%20Panel/Noise_Source_Time_Machine.jpg" height="200"></a><br><sub><b>Noise Source Time Machine</b><br><a href="Vector%20Graphics/Quarter%20Panel/Noise_Source_Time_Machine.svg">SVG</a> · <a href="Drill%20Templates/Quarter%20Panel/Noise_Source_Time_Machine.pdf">Drill</a></sub></td>
 <td align="center" valign="bottom"><a href="Images/Quarter%20Panel/Preamp_Resonant_EQ_Outsie.png"><img src="../thumbs/Modern/Images/Quarter%20Panel/Preamp_Resonant_EQ_Outsie.jpg" height="200"></a><br><sub><b>Preamp Resonant EQ Outsie</b><br><a href="Vector%20Graphics/Quarter%20Panel/Preamp_Resonant_EQ_Outsie.svg">SVG</a> · <a href="Drill%20Templates/Quarter%20Panel/Preamp_Resonant_EQ_Outsie.pdf">Drill</a></sub></td>
 <td align="center" valign="bottom"><a href="Images/Quarter%20Panel/Pulse_Divider_Boolean_Logic_NCOM.png"><img src="../thumbs/Modern/Images/Quarter%20Panel/Pulse_Divider_Boolean_Logic_NCOM.jpg" height="200"></a><br><sub><b>Pulse Divider Boolean Logic NCOM</b><br><a href="Vector%20Graphics/Quarter%20Panel/Pulse_Divider_Boolean_Logic_NCOM.svg">SVG</a> · <a href="Drill%20Templates/Quarter%20Panel/Pulse_Divider_Boolean_Logic_NCOM.pdf">Drill</a></sub></td>
-<td align="center" valign="bottom"><a href="Images/Quarter%20Panel/SOSTF.png"><img src="../thumbs/Modern/Images/Quarter%20Panel/SOSTF.jpg" height="200"></a><br><sub><b>SOSTF</b><br><a href="Vector%20Graphics/Quarter%20Panel/SOSTF.svg">SVG</a> · <a href="Drill%20Templates/Quarter%20Panel/SOSTF.pdf">Drill</a></sub></td>
 </tr>
 <tr>
+<td align="center" valign="bottom"><a href="Images/Quarter%20Panel/SOSTF.png"><img src="../thumbs/Modern/Images/Quarter%20Panel/SOSTF.jpg" height="200"></a><br><sub><b>SOSTF</b><br><a href="Vector%20Graphics/Quarter%20Panel/SOSTF.svg">SVG</a> · <a href="Drill%20Templates/Quarter%20Panel/SOSTF.pdf">Drill</a></sub></td>
 <td align="center" valign="bottom"><a href="Images/Quarter%20Panel/Triple_Chorus_Trapezoid_Generator.png"><img src="../thumbs/Modern/Images/Quarter%20Panel/Triple_Chorus_Trapezoid_Generator.jpg" height="200"></a><br><sub><b>Triple Chorus Trapezoid Generator</b><br><a href="Vector%20Graphics/Quarter%20Panel/Triple_Chorus_Trapezoid_Generator.svg">SVG</a> · <a href="Drill%20Templates/Quarter%20Panel/Triple_Chorus_Trapezoid_Generator.pdf">Drill</a></sub></td>
 <td align="center" valign="bottom"><a href="Images/Quarter%20Panel/Variable_Slope_Filter_Phaser.png"><img src="../thumbs/Modern/Images/Quarter%20Panel/Variable_Slope_Filter_Phaser.jpg" height="200"></a><br><sub><b>Variable Slope Filter Phaser</b><br><a href="Vector%20Graphics/Quarter%20Panel/Variable_Slope_Filter_Phaser.svg">SVG</a> · <a href="Drill%20Templates/Quarter%20Panel/Variable_Slope_Filter_Phaser.pdf">Drill</a></sub></td>
 </tr>

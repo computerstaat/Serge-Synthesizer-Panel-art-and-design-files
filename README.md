@@ -23,7 +23,7 @@ upload files. Plus panel artwork from 1973 paperface to STS and CGS, with drill 
 <table><tr>
 <td align="center" valign="top" width="25%"><a href="Paperface/README.md"><img src="thumbs/Paperface/Images/Module/Analog_Shift_Register.jpg" height="140"></a><br><b><a href="Paperface/README.md">Paperface</a></b><br><sub>42 panels</sub></td>
 <td align="center" valign="top" width="25%"><a href="SMMS/Paper/README.md"><img src="thumbs/SMMS/Paper/Images/Module/Dual_Processor.jpg" height="140"></a><br><b><a href="SMMS/Paper/README.md">SMMS paper</a></b><br><sub>6 panels</sub></td>
-<td align="center" valign="top" width="25%"><a href="Modern/README.md"><img src="thumbs/Modern/Images/Module/4_Stage_Sequencing_Programmer.jpg" height="140"></a><br><b><a href="Modern/README.md">SMMS metal overlay and STS</a></b><br><sub>190 panels</sub></td>
+<td align="center" valign="top" width="25%"><a href="Modern/README.md"><img src="thumbs/Modern/Images/Module/4_Stage_Sequencing_Programmer.jpg" height="140"></a><br><b><a href="Modern/README.md">SMMS metal overlay and STS</a></b><br><sub>191 panels</sub></td>
 <td align="center" valign="top" width="25%"><a href="CGS/README.md"><img src="thumbs/CGS/Images/8_Stage_Programmer_Sequencer.jpg" height="140"></a><br><b><a href="CGS/README.md">CGS (Catgirl Synth)</a></b><br><sub>74 panels</sub></td>
 </tr></table>
 
@@ -38,7 +38,7 @@ upload files. Plus panel artwork from 1973 paperface to STS and CGS, with drill 
 | Single modules | `Module` | 4U, 175 mm high, 1"–9" wide less 1/16" (1/32" off each side so neighbours don't crowd; Loudest Warning format) | 95 |
 | M-Class | `M-Class` | 7 7/8" × 7" (1/16" off each side of 8") | 28 |
 | Full panels | `Full Panel` | 17" × 7" | 26 |
-| Quarter panels | `Quarter Panel` | 4.25" × 7" | 8 |
+| Quarter panels | `Quarter Panel` | 4.25" × 7" | 9 |
 
 ## Website
 
@@ -89,6 +89,7 @@ Drill holes (mm):
 | Part | Hole |
 |---|---|
 | Knob | 7 |
+| Small rotary switch (Tayda A-6659) | 9 |
 | Banana jack | double-D, 8.33 across the round sides, 6.35 across the flats, flats left and right (Cinch 108-09xx) |
 | Toggle | 6.35 |
 | 1/4" jack | 9.5 |
