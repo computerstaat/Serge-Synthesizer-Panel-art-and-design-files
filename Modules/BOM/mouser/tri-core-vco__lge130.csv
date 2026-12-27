@@ -29,11 +29,10 @@ Mouser Part Number,Manufacturer Part Number,Manufacturer,Quantity,Description,Cu
 603-MFR-25FRF522K21,MFR-25FRF52-2K21,YAGEO,3,Resistor 2k21 1/4W 1%,"Main R28,R29,R41"
 603-MFR-25FRF52-390R,MFR-25FRF52-390R,YAGEO,1,Resistor 390R 1/4W 1%,Main R30
 603-MFR-25FRF52-14K,MFR-25FRF52-14K,YAGEO,2,Resistor 14k 1/4W 1%,"Main R32,R33"
-603-MFR-25FBF52-1K,MFR-25FBF52-1K,YAGEO,3,Resistor 1k 1/4W 1%,"Main R61 (R34 jumpered with the I/O board); I/O R6,R7"
+603-MFR-25FBF52-1K,MFR-25FBF52-1K,YAGEO,4,Resistor 1k 1/4W 1%,"Main R61 (R34 jumpered with the I/O board); I/O R5-R7 (R5 sets the LED brightness: Low-Gain's BOM lists 5K62, which leaves the LED dim; 1k is their schematic value)"
 603-MFR-25FRF52-360K,MFR-25FRF52-360K,YAGEO,1,Resistor 360k 1/4W 1%,Main R36
 603-MFR-25FBF52-150K,MFR-25FBF52-150K,YAGEO,1,Resistor 150k 1/4W 1%,Main R37
 603-MFR-25FBF52-2K,MFR-25FBF52-2K,YAGEO,2,Resistor 2k 1/4W 1%,"Main R39,R40"
-603-MFR-25FBF52-5K62,MFR-25FBF52-5K62,YAGEO,1,"Resistor 5k62 1/4W 1% (LED brightness, to taste)",I/O R5
 652-3296W-1-101LF,3296W-1-101LF,Bourns,1,Trimmer 100R multi-turn (V/OCT),Main TR1
 652-3296W-1-104LF,3296W-1-104LF,Bourns,2,"Trimmer 100k multi-turn (HI FREQ, SINE RND)","Main TR2,TR3"
 652-3296W-1-503LF,3296W-1-503LF,Bourns,1,Trimmer 50k multi-turn (SINE SYM),Main TR4

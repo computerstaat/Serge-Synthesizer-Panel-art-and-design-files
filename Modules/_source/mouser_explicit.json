@@ -277,10 +277,10 @@
     "603-MFR-25FBF52-1K",
     "MFR-25FBF52-1K",
     "YAGEO",
-    3,
+    4,
     0.1,
     "Resistor 1k 1/4W 1%",
-    "Main R61 (R34 jumpered with the I/O board); I/O R6,R7"
+    "Main R61 (R34 jumpered with the I/O board); I/O R5-R7 (R5 sets the LED brightness: Low-Gain's BOM lists 5K62, which leaves the LED dim; 1k is their schematic value)"
    ],
    [
     "603-MFR-25FRF52-360K",
@@ -308,15 +308,6 @@
     0.1,
     "Resistor 2k 1/4W 1%",
     "Main R39,R40"
-   ],
-   [
-    "603-MFR-25FBF52-5K62",
-    "MFR-25FBF52-5K62",
-    "YAGEO",
-    1,
-    0.1,
-    "Resistor 5k62 1/4W 1% (LED brightness, to taste)",
-    "I/O R5"
    ],
    [
     "652-3296W-1-101LF",

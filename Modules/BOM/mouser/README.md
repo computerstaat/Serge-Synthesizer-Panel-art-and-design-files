@@ -42,7 +42,7 @@ Files ending `__prism_cart.csv` or `__lowgain_cart_<board>.csv` are made from th
 | programmer-sequencer__cgs87s_prog.csv | 24 | 1 | $15.37 |
 | programmer-sequencer__cgs87_prog.csv | 14 | 1 | $41.52 |
 | vc-slope__cgs75_vcs.csv | 40 | 1 | $53.54 |
-| tri-core-vco__lge130.csv | 51 | 6 | $69.94 |
+| tri-core-vco__lge130.csv | 50 | 6 | $69.94 |
 | triple-wave-shaper__lge085.csv | 21 | 4 | $58.31 |
 | tri-core-vco__lowgain_cart_lge130.csv | 44 | 0 | $47.15 |
 | vc-phaser__prism_cart.csv | 22 | 0 | $62.84 |

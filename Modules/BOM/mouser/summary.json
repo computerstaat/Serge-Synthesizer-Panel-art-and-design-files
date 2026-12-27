@@ -196,7 +196,7 @@
   "boards": 1
  },
  "tri-core-vco__lge130": {
-  "lines": 51,
+  "lines": 50,
   "elsewhere": 6,
   "cost": 69.94,
   "unverified": 0,
