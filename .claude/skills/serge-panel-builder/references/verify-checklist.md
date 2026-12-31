@@ -33,6 +33,7 @@ Run this list on every module, every pass. Each item came from a real correction
 | 25 | No control is nudged off its grid position or stated midpoint "for looks". | Compute positions; compare with the grid. |
 | 26 | Custom (LE) panels: hole positions come from the maker's board, the art is Serge style, nothing copied from the maker's panel; the recorded decisions in `modules.md` are all honoured. | Eye; check modules.md. |
 | 27 | Labels are the owner's chosen words (e.g. COUPLER, not CUPL OUT) and sit at the normal 36-unit spacing like the other jacks. | Eye. |
+| 28 | New and redesigned panels: every line of "Rules for new and redesigned panels" in SKILL.md holds over the whole panel, not only where it was last corrected. | Go through the list, spot by spot. |
 
 ## Before anything is printed
 

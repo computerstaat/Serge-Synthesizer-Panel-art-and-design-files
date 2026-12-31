@@ -74,6 +74,11 @@ same mistake over the whole panel, and go through this list again before showing
 - **Jacks closer to the top, knobs at the bottom, when possible.** Outputs first, then inputs and CV jacks. Tone and
   other set-and-leave knobs (LOW, MID, HIGH, SHAPE) go in the bottom row. Don't rearrange a layout the owner already
   likes to force this.
+- **IN on the left, OUT on the right** when both fit at the same height. Fill empty space with switches rather than
+  leaving a hole.
+- **An attenuator is joined to its jack by a line**, and the name sits in a break in that line, between jack and knob. This
+  goes for input levels and for CV amounts. Attenuator knobs have an arc (the swoosh), unless it would touch a line.
+- **Stages in the order they happen**, as ATTACK, ON TIME, DECAY, OFF TIME on Trapezoid VCA.
 - **Big knobs for the main controls** when there is room: the Davies 1913 drawing on `Living_VCOs` (28 mm), as on
   String Filter (RESONANCE, SPREAD) and Frequency Shifter (MANUAL, RANGE). The pot behind stays the usual 9 mm one, 7 mm hole.
 - **No ON / OFF text beside on/off switches.** The switch's name is enough. Keep position labels when a switch picks
